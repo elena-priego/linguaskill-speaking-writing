@@ -1,0 +1,6 @@
+faster-whisper>=1.0.3
+sounddevice>=0.4.6
+numpy>=1.26
+pyttsx3>=2.90
+edge-tts>=6.1.9
+pywin32>=306; sys_platform == "win32"

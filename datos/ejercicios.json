@@ -1,0 +1,1434 @@
+{
+ "version": 1,
+ "fuente": "propio (ejercicios originales equivalentes al formato Linguaskill)",
+ "calentamiento": [
+  {
+   "pregunta": "What is your first name?",
+   "segundos": 10
+  },
+  {
+   "pregunta": "What is your family name? Please spell it for me.",
+   "segundos": 10
+  },
+  {
+   "pregunta": "Where are you from?",
+   "segundos": 10
+  },
+  {
+   "pregunta": "Do you work or are you a student?",
+   "segundos": 10
+  }
+ ],
+ "partes": {
+  "p1": [
+   {
+    "id": 1,
+    "tema": "Talk about a place in your town that you would show to a visitor.",
+    "puntos": [
+     "what the place is",
+     "why it is interesting",
+     "what the visitor could do there"
+    ],
+    "modelo": "I'd take them to the old market by the river. It's interesting because it has been there for two hundred years and the stalls sell local food. The visitor could try cheese and bread, and then walk along the river. I think it shows the real character of the town."
+   },
+   {
+    "id": 2,
+    "tema": "Talk about a skill you would like to learn.",
+    "puntos": [
+     "what the skill is",
+     "why you want to learn it",
+     "how you would learn it"
+    ],
+    "modelo": "I'd like to learn to cook properly. At the moment I only make simple dishes, and I'd like to eat more healthily. I would watch videos, follow recipes and maybe join a weekend course. In the end I want to cook for my friends."
+   },
+   {
+    "id": 3,
+    "tema": "Talk about a present you gave to someone.",
+    "puntos": [
+     "what you gave",
+     "why you chose it",
+     "how the person reacted"
+    ],
+    "modelo": "Last year I gave my brother a good pair of headphones. He listens to music all the time and his old ones were broken. I chose them after asking his friends. He was really surprised and he uses them every day."
+   },
+   {
+    "id": 4,
+    "tema": "Talk about a journey by public transport that you remember.",
+    "puntos": [
+     "where you went",
+     "what happened during the journey",
+     "how you felt about it"
+    ],
+    "modelo": "I remember a long train trip to Barcelona. At first it was relaxing, but then the train stopped for an hour because of a problem. We talked with the people next to us. In the end I was tired, but it was a nice story to tell."
+   },
+   {
+    "id": 5,
+    "tema": "Talk about how you would spend a free weekend.",
+    "puntos": [
+     "where you would go",
+     "who you would go with",
+     "why this would be a good weekend"
+    ],
+    "modelo": "I'd go to the mountains with two close friends. We would walk during the day and cook together in the evening. It would be a good weekend because I could forget about work and breathe fresh air."
+   },
+   {
+    "id": 6,
+    "tema": "Talk about a person who has helped you.",
+    "puntos": [
+     "who the person is",
+     "how they helped you",
+     "how you thanked them"
+    ],
+    "modelo": "My old teacher helped me a lot when I was preparing for an important exam. She gave me extra exercises and told me not to worry. After the exam I wrote her a long letter and gave her some flowers."
+   },
+   {
+    "id": 7,
+    "tema": "Talk about a piece of technology you use every day.",
+    "puntos": [
+     "what it is",
+     "what you use it for",
+     "what life would be like without it"
+    ],
+    "modelo": "I use my phone all the time. I use it for work messages, maps and music. Without it, life would be harder, because I would need to carry a map and a camera and I would miss many messages."
+   },
+   {
+    "id": 8,
+    "tema": "Talk about a festival or celebration in your country.",
+    "puntos": [
+     "what the celebration is",
+     "what people do",
+     "why you like it or dislike it"
+    ],
+    "modelo": "In my town we celebrate the local fiesta in summer. People go to the streets, eat together and listen to live music. I like it because the whole neighbourhood meets, but it can be very noisy at night."
+   },
+   {
+    "id": 9,
+    "tema": "Talk about a time when you worked in a team.",
+    "puntos": [
+     "what the team had to do",
+     "what your role was",
+     "what you learned from the experience"
+    ],
+    "modelo": "At university I worked in a group to prepare a presentation. My role was to organise the schedule and check the slides. I learned that it is important to listen to everybody and to share the work fairly."
+   },
+   {
+    "id": 10,
+    "tema": "Talk about a film, series or book that you would recommend.",
+    "puntos": [
+     "what it is about",
+     "why you enjoyed it",
+     "who you would recommend it to"
+    ],
+    "modelo": "I would recommend a series about a group of friends who open a restaurant. It is funny and also shows how difficult it is to start a business. I'd recommend it to anyone who needs to relax after work."
+   },
+   {
+    "id": 11,
+    "tema": "Talk about a change you would like to make in your daily routine.",
+    "puntos": [
+     "what you would change",
+     "why you want to change it",
+     "how you would make it happen"
+    ],
+    "modelo": "I'd like to get up earlier. At the moment I'm always in a hurry in the morning. I would go to bed at eleven and put the alarm clock in another room, so I'd have time for a quiet breakfast."
+   },
+   {
+    "id": 12,
+    "tema": "Talk about a healthy habit that you have or would like to have.",
+    "puntos": [
+     "what the habit is",
+     "why it is good for you",
+     "what makes it difficult"
+    ],
+    "modelo": "I try to walk to work every day. It is good for my health and it clears my head. The difficult part is when it rains or when I'm late, because then I take the bus."
+   },
+   {
+    "id": 13,
+    "tema": "Talk about a way you could help in your local community.",
+    "puntos": [
+     "what you could do",
+     "why it would be useful",
+     "what problems you might have"
+    ],
+    "modelo": "I could help older neighbours with their shopping. It would be useful because many of them live alone and find it hard to carry heavy bags. The main problem might be finding time during the week."
+   },
+   {
+    "id": 14,
+    "tema": "Talk about a holiday destination you would like to visit.",
+    "puntos": [
+     "where it is",
+     "what you would do there",
+     "why you have not been yet"
+    ],
+    "modelo": "I'd love to visit Japan. I would see the temples, try the food and take the fast train. I haven't been yet because it is expensive and I need to save more money and holidays."
+   },
+   {
+    "id": 15,
+    "tema": "Talk about a mistake you made and what you learned from it.",
+    "puntos": [
+     "what the mistake was",
+     "what happened as a result",
+     "what you do differently now"
+    ],
+    "modelo": "Once I forgot to send an important email to a client. The client was angry and we had to apologise. Now I write a list every morning and I check it before I leave the office."
+   },
+   {
+    "id": 16,
+    "tema": "Talk about a hobby that you enjoy in your free time.",
+    "puntos": [
+     "what the hobby is",
+     "how you started it",
+     "why you would recommend it"
+    ],
+    "modelo": "I enjoy taking photographs of old buildings. I started when my uncle lent me his camera a few years ago. I would recommend it because it makes you look at your city in a different way, and it is cheap and relaxing."
+   },
+   {
+    "id": 17,
+    "tema": "Talk about a meal that you cooked for other people.",
+    "puntos": [
+     "what you cooked",
+     "who you cooked for",
+     "how the meal turned out"
+    ],
+    "modelo": "Last month I cooked a vegetable lasagne for my parents. They had come to see my new flat, so I wanted everything to be perfect. The pasta was a little dry, but they said it was delicious and they asked for more."
+   },
+   {
+    "id": 18,
+    "tema": "Talk about an animal that you know well or would like to have.",
+    "puntos": [
+     "what the animal is",
+     "why you like it",
+     "what you would need to look after it"
+    ],
+    "modelo": "I would love to have a dog. Dogs are friendly and they make you go out for a walk every day. To look after one I would need a bigger flat, some free time in the evenings and enough money for the vet."
+   },
+   {
+    "id": 19,
+    "tema": "Talk about a time when you arrived late for something.",
+    "puntos": [
+     "where you were going",
+     "why you were late",
+     "what happened when you arrived"
+    ],
+    "modelo": "Once I was late for a job interview because my bus broke down. I had to run the last ten minutes and I was very nervous. I apologised, and the manager smiled and said it could happen to anyone. I got the job."
+   },
+   {
+    "id": 20,
+    "tema": "Talk about a shop or market where you like to buy things.",
+    "puntos": [
+     "where it is",
+     "what you usually buy there",
+     "why you prefer it to other places"
+    ],
+    "modelo": "I like the small bookshop near my house. I usually buy novels and sometimes a card for a friend. I prefer it to a big store because the owner knows me and gives me good advice about what to read."
+   },
+   {
+    "id": 21,
+    "tema": "Talk about a lesson or class that you really enjoyed.",
+    "puntos": [
+     "what the class was about",
+     "what made it enjoyable",
+     "what you remember from it"
+    ],
+    "modelo": "I really enjoyed a history class at school. The teacher told stories instead of reading from the book, so it was never boring. I still remember a lesson about Roman roads, and I think about it often, because we built a small model in groups."
+   },
+   {
+    "id": 22,
+    "tema": "Talk about your favourite time of the year.",
+    "puntos": [
+     "which season or month it is",
+     "what the weather is like",
+     "what you like doing then"
+    ],
+    "modelo": "My favourite time is early autumn. The weather is still warm but not too hot, and the evenings are calm. I like having dinner outside with friends and going for long walks when the leaves start to change colour and the park is quiet."
+   },
+   {
+    "id": 23,
+    "tema": "Talk about a sport or game that you play or would like to try.",
+    "puntos": [
+     "what the sport or game is",
+     "who you play with",
+     "what you find difficult or exciting about it"
+    ],
+    "modelo": "I play table tennis with some colleagues after work. We have a small table in the office and we play twice a week. It is exciting because the ball is so fast, but I find it hard to keep the score in my head."
+   },
+   {
+    "id": 24,
+    "tema": "Talk about a room or a place in your home where you like to spend time.",
+    "puntos": [
+     "which place it is",
+     "what it looks like",
+     "what you do there"
+    ],
+    "modelo": "My favourite place is the small balcony of my flat. It has two chairs and a lot of plants, and it looks onto a quiet street. I drink my coffee there in the morning and I often read there on warm evenings after work."
+   },
+   {
+    "id": 25,
+    "tema": "Talk about something you did to learn or practise a foreign language.",
+    "puntos": [
+     "what you did",
+     "how it helped you",
+     "what you would advise other learners to do"
+    ],
+    "modelo": "I watched series in English with subtitles for a whole year. It helped me understand natural speech and learn useful phrases. I would advise other learners to choose something they really like, because then it really doesn't feel like studying at all."
+   }
+  ],
+  "p2_1": [
+   {
+    "id": 1,
+    "intro": "You will hear a tutor talking to a student about a group project.",
+    "texto_audio": "Thank you for coming in. I have read your draft and I'd like to go through the main points with you. First, the topic is good, but it is too broad, so you need to choose one clear question and stay with it. Second, your sources are mostly websites. I'd like you to add at least three academic articles, because they will make your arguments stronger. Third, the structure needs work. Your conclusion repeats the introduction, and it should say what you found instead. Finally, the deadline is firm. The group must submit the project by the end of the month, so please agree who writes each section this week. If you have problems, send me a short email and I will reply within a day.",
+    "puntos_clave": [
+     "choose one clear question",
+     "add academic sources",
+     "write a conclusion with results",
+     "agree who writes each section"
+    ],
+    "modelo": "The tutor said the topic is too broad, so the student should choose one clear question. She also needs academic articles, not only websites, and a conclusion that explains the findings. Finally, the group must decide who writes each section because the deadline is firm."
+   },
+   {
+    "id": 2,
+    "intro": "You will hear a manager talking to staff about changes at a small shop.",
+    "texto_audio": "Good morning, everyone. I want to explain some changes starting next month. The shop will open one hour earlier on Saturdays, because many customers told us they prefer shopping in the morning. To help with this, we are going to introduce a new timetable, and you will get it by Friday. We are also buying a new payment system. It is faster, but everybody needs training, so there will be two short sessions on Wednesday. Lastly, we want to make the window display more attractive. If you have any ideas, please put them in the box in the staff room before the end of next week. I'm sure these changes will help the shop to grow.",
+    "puntos_clave": [
+     "open one hour earlier on Saturdays",
+     "new timetable by Friday",
+     "training for the new payment system",
+     "ideas for the window display"
+    ],
+    "modelo": "The manager announced that the shop will open earlier on Saturdays and that staff will get a new timetable on Friday. Everyone needs training for the new payment system, and people can leave ideas for the window display in the staff room."
+   },
+   {
+    "id": 3,
+    "intro": "You will hear a guide talking to a group before a walking tour.",
+    "texto_audio": "Welcome, everybody. Before we start, here are some important things. Today's walk is about eight kilometres, and it will take around three hours with two stops. Please make sure you have enough water, because there are no shops on the way. The path is rocky in some places, so wear strong shoes. We will stop at the old castle for lunch, and you can bring your own food or buy a sandwich from me for five euros. Finally, the weather can change quickly here. If it starts to rain heavily, I will take a shorter route back, so please stay close to the group and listen to my instructions.",
+    "puntos_clave": [
+     "eight kilometres, three hours",
+     "bring enough water",
+     "lunch at the castle",
+     "shorter route if it rains"
+    ],
+    "modelo": "The guide explained that the walk is eight kilometres and takes about three hours. People must bring water and wear strong shoes. They will have lunch at the castle, and if it rains heavily they will go back by a shorter route."
+   },
+   {
+    "id": 4,
+    "intro": "You will hear a college adviser talking to a student about studying abroad.",
+    "texto_audio": "I'm glad you are thinking about studying abroad, because it can be a great experience. Let me explain how it works. You can apply in your second year, and the application is due in March, so you have time to prepare. You'll need a language certificate, which is why your English test is important. The cost is not as high as people think, because there are grants that cover part of the flight and the accommodation. One thing to remember is that you must choose subjects that match your degree, otherwise they will not count. Come back next week with a list of three universities and we can compare them together.",
+    "puntos_clave": [
+     "apply in second year, due in March",
+     "language certificate needed",
+     "grants for flight and accommodation",
+     "choose subjects that match the degree"
+    ],
+    "modelo": "The adviser said the student can apply in the second year and must send the application by March. A language certificate is needed, there are grants for flights and accommodation, and the subjects have to match the degree."
+   },
+   {
+    "id": 5,
+    "intro": "You will hear a team leader talking about an office move.",
+    "texto_audio": "Hello, team. As you know, we are moving to a new office in April, and I'd like to share the plan. The new building is closer to the station, so most of you will have a shorter journey. We will change to open-plan desks, but there will be two quiet rooms for phone calls and meetings. The move will take place over a weekend, and the company will pay for professional movers. Your job is to pack your personal things in the boxes that will arrive on the twentieth. Please label each box with your name and your new desk number, which you will receive by email. If you have any worries, come and talk to me this week.",
+    "puntos_clave": [
+     "closer to the station",
+     "open-plan desks and quiet rooms",
+     "movers over a weekend",
+     "pack and label your own boxes"
+    ],
+    "modelo": "The leader said the new office is closer to the station and has open-plan desks with two quiet rooms. Professional movers will do the move over a weekend, but staff must pack and label their own boxes."
+   },
+   {
+    "id": 6,
+    "intro": "You will hear a librarian talking to new members.",
+    "texto_audio": "Welcome to the city library. I'd like to tell you about some services that are included in your membership. You can borrow up to ten books at the same time for three weeks, and you can renew them online if nobody else has asked for them. We also have a quiet study floor, which is open until midnight during exam periods. There are free computers, but you must book them in advance at the front desk. Finally, every Thursday we organise a conversation club in English and Spanish, which is a great way to meet people. If you lose a book, you only pay the price of a new copy, so don't worry too much.",
+    "puntos_clave": [
+     "borrow ten books for three weeks",
+     "study floor open until midnight",
+     "book computers in advance",
+     "conversation club on Thursdays"
+    ],
+    "modelo": "The librarian explained that members can borrow ten books for three weeks and renew them online. The study floor stays open until midnight in exams, computers must be booked in advance, and there is a conversation club every Thursday."
+   },
+   {
+    "id": 7,
+    "intro": "You will hear a organiser talking to volunteers before a charity run.",
+    "texto_audio": "Thank you all for helping with the charity run on Sunday. Let me explain what we need. First, please arrive at seven o'clock, because the runners will start registering at eight. You will wear the green T-shirts that we will give you at the entrance. Some of you will work at the water stations along the route, and others will stand at the finish line to hand out medals. We expect about eight hundred runners, so it will be busy. Remember that safety is the most important thing, so if a runner looks unwell, call the medical team immediately. At the end, we will all have lunch together, and the company is paying for it.",
+    "puntos_clave": [
+     "arrive at seven o'clock",
+     "wear the green T-shirt",
+     "work at water stations or the finish line",
+     "call the medical team if a runner is unwell"
+    ],
+    "modelo": "The organiser asked the volunteers to arrive at seven and wear the green T-shirts. They will work at the water stations or the finish line, and they must call the medical team if a runner looks unwell."
+   },
+   {
+    "id": 8,
+    "intro": "You will hear a teacher talking to parents at a school meeting.",
+    "texto_audio": "Good evening, and thank you for coming. I'd like to talk about the school trip next month. We are going to a science museum, and the bus will leave at eight in the morning and come back around five. Students need to bring a packed lunch, but please do not include nuts, because one child is allergic. The cost is twelve euros, and you can pay online or give the money to your child in an envelope. There will be four teachers and two parents with the group. If you would like to be one of them, please tell me by Friday. I'll send a letter tomorrow with all these details.",
+    "puntos_clave": [
+     "bus leaves at eight, back at five",
+     "packed lunch without nuts",
+     "twelve euros, pay online or in cash",
+     "parents can volunteer by Friday"
+    ],
+    "modelo": "The teacher said the bus leaves at eight and returns at five. Children should bring a lunch without nuts, the trip costs twelve euros, and any parent who wants to help should tell her by Friday."
+   },
+   {
+    "id": 9,
+    "intro": "You will hear a gym instructor talking to a new member.",
+    "texto_audio": "Welcome to the gym. Let me tell you how we will start. First, we'll do a fitness test today, which takes about twenty minutes, so I can design a programme that suits you. After that, I recommend coming three times a week, because it is better to do short regular sessions than one long one. You can use the pool, but you need a swimming cap, which you can buy at reception. Some classes, like spinning, are very popular, so you must book them two days before. Finally, please wipe the machines after you use them, and if you have any pain, stop and tell me.",
+    "puntos_clave": [
+     "fitness test today",
+     "come three times a week",
+     "swimming cap for the pool",
+     "book popular classes two days before"
+    ],
+    "modelo": "The instructor said she would do a fitness test first and then recommended three short sessions a week. The member needs a cap for the pool and has to book popular classes two days in advance."
+   },
+   {
+    "id": 10,
+    "intro": "You will hear a travel agent talking to a customer about a holiday.",
+    "texto_audio": "Thanks for choosing us. Let me summarise your holiday package. You will fly on the tenth of July at six in the morning, so you must be at the airport at four. The hotel is near the beach, and the price includes breakfast but not dinner. There is a boat trip on the third day, which is optional, and it costs forty euros per person. I also recommend buying travel insurance, because the weather can be unpredictable and you can get your money back if you cancel. You can pay half now and the rest one month before departure. I'll email you the documents this afternoon.",
+    "puntos_clave": [
+     "flight on the tenth at six",
+     "hotel near the beach with breakfast",
+     "optional boat trip for forty euros",
+     "travel insurance recommended"
+    ],
+    "modelo": "The agent explained that the flight is on the tenth of July at six in the morning. The hotel is by the beach with breakfast included, the boat trip is optional and costs forty euros, and she recommends travel insurance."
+   },
+   {
+    "id": 11,
+    "intro": "You will hear a doctor's receptionist talking to a patient on the phone.",
+    "texto_audio": "Hello, this is the health centre. I'm calling about your appointment. Unfortunately, Doctor Garcia is ill, so we have to change it to Thursday at ten thirty. If that is not possible, you can see another doctor tomorrow afternoon. Please remember that you must not eat anything for eight hours before the blood test, but you can drink water. Also, bring your health card and the results of your last test. If you are more than fifteen minutes late, we may have to give your time to another patient. You can call us back or answer by text message to confirm.",
+    "puntos_clave": [
+     "appointment moved to Thursday at ten thirty",
+     "alternative: another doctor tomorrow",
+     "no food for eight hours before the test",
+     "bring health card and last results"
+    ],
+    "modelo": "The receptionist said the appointment is now on Thursday at ten thirty, or tomorrow afternoon with another doctor. The patient must not eat for eight hours before the blood test and should bring the health card and old results."
+   },
+   {
+    "id": 12,
+    "intro": "You will hear a lecturer talking to students about an assignment.",
+    "texto_audio": "Before we finish, I want to talk about your final assignment. You must write a report of fifteen hundred words about a company of your choice. You should describe what the company does, analyse one problem it has and suggest a solution. Please do not copy from the internet, because we will check every report with a special programme. The deadline is the fifth of December, and there are no extensions unless you have a medical certificate. I'll be available on Mondays from two to four if you want to discuss your ideas, and you can also send me a plan by email for feedback.",
+    "puntos_clave": [
+     "report of fifteen hundred words",
+     "describe, analyse a problem and suggest a solution",
+     "deadline on the fifth of December",
+     "office hours on Mondays"
+    ],
+    "modelo": "The lecturer said students must write a fifteen hundred word report about a company, with a problem and a solution. The deadline is the fifth of December with no extensions, and she is available on Mondays for questions."
+   },
+   {
+    "id": 13,
+    "intro": "You will hear a restaurant owner talking to the kitchen and waiting staff.",
+    "texto_audio": "Good afternoon. We have a very busy weekend ahead because there is a big festival in town. We are going to open the restaurant at noon instead of one o'clock. The menu will be shorter, with only six main dishes, so that the kitchen can work faster. We'll also take on two temporary waiters, and I'd like the experienced staff to help them on the first day. Remember, customers will wait longer than usual, so be polite and offer them water. Finally, nobody can take holiday this weekend, but you will receive a day off next week to make up for it.",
+    "puntos_clave": [
+     "open at noon instead of one",
+     "shorter menu with six main dishes",
+     "two temporary waiters",
+     "day off next week as compensation"
+    ],
+    "modelo": "The owner said the restaurant will open at noon and use a shorter menu with six dishes. Two temporary waiters will join, and nobody can take holiday this weekend, but everyone will get a day off next week."
+   },
+   {
+    "id": 14,
+    "intro": "You will hear a neighbourhood association president speaking at a meeting.",
+    "texto_audio": "Thank you for coming tonight. First, I'd like to say that the new playground in the park is finished, and the opening will be on Saturday at eleven. Second, the council has agreed to put two more bins on our street after our complaint about rubbish. Third, we are organising a clean-up day on the fifteenth of May, and we need at least twenty volunteers. Finally, the annual fee for members will go up by two euros, because the cost of the community garden has increased. If you disagree, you can say so now, and we will take a vote at the end of the meeting.",
+    "puntos_clave": [
+     "playground opens on Saturday",
+     "two more bins on the street",
+     "clean-up day with twenty volunteers",
+     "membership fee goes up by two euros"
+    ],
+    "modelo": "The president announced that the playground opens on Saturday and the council will add two bins on the street. They need twenty volunteers for a clean-up day on the fifteenth of May, and the fee rises by two euros."
+   },
+   {
+    "id": 15,
+    "intro": "You will hear a careers adviser talking to a graduate about job interviews.",
+    "texto_audio": "Congratulations on getting an interview. I'd like to give you some practical advice. Firstly, research the company, because they will ask you why you want to work there. Secondly, prepare examples of situations where you solved a problem, and use simple structures to explain them: what happened, what you did and what the result was. Thirdly, dress smartly and arrive fifteen minutes early, so you are not stressed. Finally, prepare two questions to ask the interviewer, for example about training or the team. That shows you are interested. Let's practise tomorrow if you have time.",
+    "puntos_clave": [
+     "research the company",
+     "prepare examples of solving problems",
+     "dress smartly and arrive fifteen minutes early",
+     "prepare two questions for the interviewer"
+    ],
+    "modelo": "The adviser said the graduate should research the company and prepare examples of how she solved problems. She should dress smartly, arrive early and prepare two questions for the interviewer, for example about training."
+   },
+   {
+    "id": 16,
+    "intro": "You will hear a bank clerk talking to a customer who wants to open an account.",
+    "texto_audio": "Thank you for choosing our bank. Let me explain how the youth account works. First, there is no monthly fee for customers under twenty-six, so you will not pay anything to keep the account open. Second, you will receive a debit card within five working days, and it will be sent to your home address, so please check that the address on your form is correct. Third, you can use the mobile app to see your payments and to block your card if you lose it, which is very quick and easy. Finally, if you would like to save money, we can set up a small automatic transfer each month into a separate savings account. Many young customers find that useful. Do you have any questions before you sign the form?",
+    "puntos_clave": [
+     "no monthly fee under twenty-six",
+     "card arrives in five working days",
+     "app can block a lost card",
+     "automatic monthly transfer to savings"
+    ],
+    "modelo": "The clerk said there is no monthly fee for customers under twenty-six and that the card will arrive at home in five working days. The app lets the customer block a lost card, and an automatic monthly transfer can be set up for savings."
+   },
+   {
+    "id": 17,
+    "intro": "You will hear a hotel receptionist giving information to a guest who has just arrived.",
+    "texto_audio": "Welcome to the Riverside Hotel, Mr Collins. Your room is on the fourth floor, number four twelve, and the lift is just behind you. Breakfast is served from half past six until ten in the restaurant on the ground floor, and it is included in your price. If you want to use the gym, it is in the basement and it opens at six, but you will need to show your room key at the door. One more thing, the hotel is next to a building site, so there may be some noise during the day. If that is a problem, I can move you to a quieter room at the back tomorrow. Finally, check-out is at eleven, but we can keep your luggage if your train is much later.",
+    "puntos_clave": [
+     "room four twelve on the fourth floor",
+     "breakfast from half past six to ten",
+     "gym in the basement, show the key",
+     "quieter room possible because of noise"
+    ],
+    "modelo": "The receptionist told the guest that his room is number four twelve and that breakfast is served until ten. The gym is in the basement and he must show his key. She also offered a quieter room at the back because of building noise."
+   },
+   {
+    "id": 18,
+    "intro": "You will hear a teacher talking to students about an end-of-year party.",
+    "texto_audio": "Before you go home, I would like to tell you about the end-of-year party. It will take place on the last Friday of June, in the school garden, starting at six o'clock. Each student should bring something to share, either a salad, some fruit or a cake, and please write on a piece of paper if your food contains nuts. We have asked a local band to play for an hour, and they are doing it for free, which is very generous. Some of you have offered to help with the decoration, and we will meet in the hall on Wednesday after lessons to prepare everything. If it rains, we will move the party inside the sports hall, so you do not need to worry about the weather. I hope to see you all there with your families.",
+    "puntos_clave": [
+     "party on the last Friday of June",
+     "bring food and mention nuts",
+     "local band plays for an hour",
+     "decorate on Wednesday after lessons"
+    ],
+    "modelo": "The teacher said the party is on the last Friday of June at six and everyone should bring food, saying if it has nuts. A local band will play for free, and helpers will prepare the decoration on Wednesday after lessons."
+   },
+   {
+    "id": 19,
+    "intro": "You will hear an IT support worker talking to an employee with a computer problem.",
+    "texto_audio": "Hi, this is Sam from IT support. I have looked at the problem with your laptop, and I can tell you what is happening. The main reason it is so slow is that the hard disk is almost full, so I suggest deleting old files or moving them to the shared drive. Second, you have not updated your system for three months, so I will send you a message this afternoon, and you must click the button and restart the laptop. Third, I noticed that you use the same password for several accounts, which is risky, so please change it today using the guide on our website. Lastly, if the laptop is still slow next week, bring it to my desk on the second floor and I will give you a replacement the same day. Please do not wait too long.",
+    "puntos_clave": [
+     "hard disk is almost full",
+     "update and restart the laptop",
+     "change the repeated password",
+     "bring it to the second floor if still slow"
+    ],
+    "modelo": "Sam explained that the laptop is slow because the hard disk is nearly full, so old files should be deleted or moved. The employee must update and restart it, change the password she uses everywhere, and bring the laptop to the second floor if the problem continues."
+   },
+   {
+    "id": 20,
+    "intro": "You will hear a landlord talking to a new tenant about the flat.",
+    "texto_audio": "Here are the keys, and I will quickly go through the main points. The rent is due on the first of each month, and you should pay it by bank transfer, never in cash. The heating is controlled by this small panel, and please remember to turn it down when you go out, because the bills are shared between all flats in the building. The rubbish is collected on Mondays and Thursdays, and the bins are in the yard behind the house. Finally, if something breaks, for example a tap or a light, do not try to repair it yourself. Send me a message and I will call a technician, and I will pay for the repair unless the damage was your fault. If you have any other question, you can call me at any time, even in the evening, because I live nearby.",
+    "puntos_clave": [
+     "pay rent by transfer on the first",
+     "turn heating down when out",
+     "rubbish collected Monday and Thursday",
+     "tell landlord about repairs"
+    ],
+    "modelo": "The landlord said the rent must be paid by transfer on the first of the month and that the tenant should turn the heating down when out. Rubbish is collected on Mondays and Thursdays, and any broken item should be reported to him, not repaired by the tenant."
+   },
+   {
+    "id": 21,
+    "intro": "You will hear a museum guide welcoming a school group.",
+    "texto_audio": "Good morning, everybody, and welcome to the City Museum. Today we are going to visit three rooms. First, we will look at the room about the Stone Age, where you can see tools and even a real bone from an animal. Second, there is a short film about how the town grew, and it lasts fifteen minutes, so please sit quietly and keep your phones in your bags. After that, you can try the activity room, where you can make your own clay pot, and the teachers will help you. Lastly, I must remind you not to touch the objects in the glass cases, because they are very old and delicate. If you have a question, raise your hand and I will answer it. We have about an hour, so there is plenty of time to look around.",
+    "puntos_clave": [
+     "Stone Age room with tools and a bone",
+     "fifteen-minute film about the town",
+     "make a clay pot in the activity room",
+     "do not touch objects in glass cases"
+    ],
+    "modelo": "The guide said the group will see the Stone Age room, with tools and a bone, and watch a fifteen-minute film about the town. They can make a clay pot in the activity room, but they must not touch the objects in the glass cases."
+   },
+   {
+    "id": 22,
+    "intro": "You will hear a car hire agent explaining the rental conditions to a customer.",
+    "texto_audio": "Thank you for waiting, Ms Turner. I have prepared the contract, so let me explain the most important conditions. You are renting a small car for four days, and the price includes unlimited mileage, so you can drive as far as you want. The car has a full tank of petrol now, and we ask you to return it full, otherwise we will charge you for the fuel at a higher price. Second, only the person who signs the contract can drive, but for ten euros a day you can add a second driver. Finally, if there is any accident or problem, call the number on the keyring immediately, and do not leave the car unattended until we answer. The car must be returned here by five on Friday, so please plan your journey back carefully, and enjoy your trip.",
+    "puntos_clave": [
+     "four days with unlimited mileage",
+     "return the car with a full tank",
+     "second driver costs ten euros a day",
+     "call the keyring number after an accident"
+    ],
+    "modelo": "The agent said the four-day rental includes unlimited mileage and that the car must be returned with a full tank. A second driver costs ten euros a day, and in an accident the customer must call the number on the keyring."
+   },
+   {
+    "id": 23,
+    "intro": "You will hear a vet talking to a pet owner after a check-up.",
+    "texto_audio": "Well, I am pleased to say that your dog is generally in very good health. However, I would like to give you some advice. First, he has put on about two kilos since last year, so I recommend giving him smaller portions and fewer snacks. Second, I noticed some problems with his teeth, so you should brush them twice a week with the special toothpaste that you can buy at reception. Third, he needs a vaccination in October, so please make an appointment about two weeks before that. Finally, because he is getting older, a long walk in the morning is better than short runs, and you should avoid very hot hours in summer. Please call me if he stops eating or seems unusually tired. I would like to see him again in six months.",
+    "puntos_clave": [
+     "smaller portions and fewer snacks",
+     "brush his teeth twice a week",
+     "vaccination in October",
+     "long morning walk, avoid heat"
+    ],
+    "modelo": "The vet said the dog is healthy but has gained weight, so he needs smaller portions and fewer snacks. The owner should brush his teeth twice a week, book his vaccination for October, and take him on a long walk in the morning."
+   },
+   {
+    "id": 24,
+    "intro": "You will hear the director of a language school talking to new students.",
+    "texto_audio": "Welcome to the school, and I hope you will enjoy your course. I would like to start with the timetable. Classes begin at nine o'clock and finish at half past twelve, with a break of twenty minutes at ten thirty. In the afternoon, there are optional activities, such as a visit to the old town on Tuesday and a film night on Thursday, and you can sign up on the board by the entrance. Second, the school has a rule that you must speak English in the building, even during the break, because it is the best way to improve. Do not worry if you make mistakes, because everybody does, and the teachers are here to help you. Finally, on Friday you will do a short test, which is not to give you a mark, but to help your teacher see what you need to practise.",
+    "puntos_clave": [
+     "classes from nine to half past twelve",
+     "optional activities in the afternoon",
+     "speak English in the building",
+     "short test on Friday to check needs"
+    ],
+    "modelo": "The director explained that classes run from nine to half past twelve, with optional activities in the afternoon. Students must speak English throughout the building, and they will do a short test on Friday so teachers know what to practise."
+   },
+   {
+    "id": 25,
+    "intro": "You will hear a cycling instructor talking to a group of beginners.",
+    "texto_audio": "Good afternoon, everyone. Today is your first lesson, and we are going to start slowly. First, please check that your helmet fits tightly, because I will not let anybody ride without one. Second, we will practise in the car park, where there is no traffic, and we will begin with braking and turning, which are the basic skills you need. After about an hour, we will try a short ride on the quiet path along the river, and I will cycle at the front and another instructor will stay at the back. Lastly, please bring a bottle of water next time, and wear comfortable clothes that are not too loose, because they can get caught in the chain. Does anyone feel nervous? That's completely normal, and by the end of the week you will feel much more confident.",
+    "puntos_clave": [
+     "helmet must fit tightly",
+     "practise braking and turning in the car park",
+     "short ride along the river after an hour",
+     "bring water and wear close-fitting clothes"
+    ],
+    "modelo": "The instructor said everyone must wear a tight helmet and that they will practise braking and turning in the car park. After an hour they will ride along the river, and next time they should bring water and avoid loose clothes."
+   }
+  ],
+  "p2_2": [
+   {
+    "id": 1,
+    "tema": "You will hear three questions about learning to cook.",
+    "puntos": [
+     "your first dish",
+     "cooking with other people",
+     "cooking classes"
+    ],
+    "preguntas": [
+     "What was the first dish you learned to make?",
+     "Do you prefer cooking alone or with other people?",
+     "Would you recommend cooking classes to a friend? Why?"
+    ],
+    "modelos": [
+     "I learned to make a tortilla with my grandmother. It was difficult to turn it over, but it tasted great.",
+     "I prefer cooking with others because it's more fun and we can share the work.",
+     "Yes, I would, because a teacher can show you tricks that you can't learn from a book."
+    ]
+   },
+   {
+    "id": 2,
+    "tema": "You will hear three questions about public transport in your city.",
+    "puntos": [
+     "how you travel",
+     "problems",
+     "improvements"
+    ],
+    "preguntas": [
+     "How do you usually travel around your city?",
+     "What is the biggest problem with public transport where you live?",
+     "If you could change one thing, what would it be?"
+    ],
+    "modelos": [
+     "I usually take the metro because it is fast and cheap.",
+     "The biggest problem is that buses are often late and very crowded in the morning.",
+     "I would add more buses at rush hour, so people would not have to wait so long."
+    ]
+   },
+   {
+    "id": 3,
+    "tema": "You will hear three questions about reading.",
+    "puntos": [
+     "your habits",
+     "paper or screen",
+     "reading for children"
+    ],
+    "preguntas": [
+     "How often do you read for pleasure?",
+     "Do you prefer reading on paper or on a screen?",
+     "How can parents encourage children to read?"
+    ],
+    "modelos": [
+     "I read for about half an hour before going to bed, nearly every day.",
+     "I prefer paper because my eyes get tired with screens, but a tablet is easier when I travel.",
+     "Parents can read with them every night and let them choose the books they like."
+    ]
+   },
+   {
+    "id": 4,
+    "tema": "You will hear three questions about working from home.",
+    "puntos": [
+     "advantages",
+     "disadvantages",
+     "your preference"
+    ],
+    "preguntas": [
+     "What are the main advantages of working from home?",
+     "What problems can it cause?",
+     "Would you prefer to work from home or in an office?"
+    ],
+    "modelos": [
+     "You save time because you don't travel, and you can organise your day more freely.",
+     "It can be lonely and it is difficult to separate work from free time.",
+     "I would choose a mix: two days at home and three in the office, to see my colleagues."
+    ]
+   },
+   {
+    "id": 5,
+    "tema": "You will hear three questions about shopping.",
+    "puntos": [
+     "where you shop",
+     "online or in shops",
+     "buying things you don't need"
+    ],
+    "preguntas": [
+     "Where do you usually do your shopping?",
+     "Do you prefer shopping online or in the shops?",
+     "Why do people often buy things they do not need?"
+    ],
+    "modelos": [
+     "I do my food shopping in a small supermarket near my house.",
+     "Online is easier for clothes, but I like going to shops for food, because I can see what I'm buying.",
+     "Because of advertising and special offers. People think they are saving money, but they aren't."
+    ]
+   },
+   {
+    "id": 6,
+    "tema": "You will hear three questions about sport.",
+    "puntos": [
+     "sport you do",
+     "sport at school",
+     "watching sport"
+    ],
+    "preguntas": [
+     "What sport or physical activity do you do?",
+     "Should sport be compulsory at school?",
+     "Why do so many people enjoy watching sport?"
+    ],
+    "modelos": [
+     "I go running twice a week in the park near my home.",
+     "I think it should, because many children don't move enough, but it should be fun, not a competition.",
+     "Because it creates emotion and a feeling of belonging to a group."
+    ]
+   },
+   {
+    "id": 7,
+    "tema": "You will hear three questions about holidays.",
+    "puntos": [
+     "last holiday",
+     "beach or city",
+     "planning"
+    ],
+    "preguntas": [
+     "Where did you go on your last holiday?",
+     "Do you prefer a beach holiday or a city break?",
+     "Do you like planning everything, or deciding on the way?"
+    ],
+    "modelos": [
+     "I went to the south of Portugal with my partner. The food was fantastic.",
+     "I prefer a city break, because there is more to see, and I get bored on the beach.",
+     "I plan the main things, like hotels, but I leave free time to decide what to do."
+    ]
+   },
+   {
+    "id": 8,
+    "tema": "You will hear three questions about social media.",
+    "puntos": [
+     "how you use it",
+     "risks",
+     "children and social media"
+    ],
+    "preguntas": [
+     "How do you use social media in your daily life?",
+     "What are the main risks of social media?",
+     "At what age should children be allowed to use it?"
+    ],
+    "modelos": [
+     "I mainly use it to see photos of friends and to follow the news.",
+     "People can spend too much time on it, and they can share private information.",
+     "I think not before fourteen, and parents should check what they are doing."
+    ]
+   },
+   {
+    "id": 9,
+    "tema": "You will hear three questions about friendship.",
+    "puntos": [
+     "old friends",
+     "making new friends",
+     "qualities of a good friend"
+    ],
+    "preguntas": [
+     "Do you keep in touch with friends from school?",
+     "Is it easy to make new friends as an adult?",
+     "What makes a good friend?"
+    ],
+    "modelos": [
+     "Yes, I see two of them every month, and we talk in a group chat.",
+     "It's harder, because adults have less free time, but work and hobbies help.",
+     "A good friend listens, is honest and is there when you have problems."
+    ]
+   },
+   {
+    "id": 10,
+    "tema": "You will hear three questions about the environment.",
+    "puntos": [
+     "what you do",
+     "companies",
+     "governments"
+    ],
+    "preguntas": [
+     "What do you do in your daily life to protect the environment?",
+     "What should companies do to reduce pollution?",
+     "Should governments make recycling compulsory?"
+    ],
+    "modelos": [
+     "I recycle at home and I try to use the bike instead of the car.",
+     "They should use less plastic in packaging and use renewable energy.",
+     "Yes, with fines for people who don't recycle, because voluntary systems don't work well enough."
+    ]
+   },
+   {
+    "id": 11,
+    "tema": "You will hear three questions about languages.",
+    "puntos": [
+     "why you study English",
+     "best way to learn",
+     "using it"
+    ],
+    "preguntas": [
+     "Why are you learning English?",
+     "What is the best way to learn a language?",
+     "Do you often have the chance to speak English?"
+    ],
+    "modelos": [
+     "I need it for my job and also to travel without problems.",
+     "Practising every day, speaking with people and not being afraid of mistakes.",
+     "Not as often as I'd like, only with some colleagues, so I look for opportunities online."
+    ]
+   },
+   {
+    "id": 12,
+    "tema": "You will hear three questions about neighbours.",
+    "puntos": [
+     "your neighbours",
+     "noise",
+     "community"
+    ],
+    "preguntas": [
+     "Do you know your neighbours well?",
+     "How can people solve problems about noise?",
+     "Why is it important to have a good relationship with neighbours?"
+    ],
+    "modelos": [
+     "I know the ones on my floor and we say hello, but we don't spend time together.",
+     "The best thing is to talk politely first, before making a complaint.",
+     "Because they can help you in an emergency, and it is nicer to live in a friendly place."
+    ]
+   },
+   {
+    "id": 13,
+    "tema": "You will hear three questions about health.",
+    "puntos": [
+     "eating",
+     "sleep",
+     "stress"
+    ],
+    "preguntas": [
+     "Do you think you eat healthily?",
+     "How many hours do you sleep, and is it enough?",
+     "What do you do to reduce stress?"
+    ],
+    "modelos": [
+     "Mostly yes, although I eat too many sweets when I'm tired.",
+     "About six hours, and it is not enough. I'd like to sleep seven or eight.",
+     "I go for a walk or I listen to music. It helps me to relax after work."
+    ]
+   },
+   {
+    "id": 14,
+    "tema": "You will hear three questions about city life.",
+    "puntos": [
+     "advantages",
+     "disadvantages",
+     "where you want to live"
+    ],
+    "preguntas": [
+     "What do you like most about living in a city?",
+     "What are the disadvantages of a big city?",
+     "Where would you like to live in the future?"
+    ],
+    "modelos": [
+     "There are many things to do, and it's easy to find work.",
+     "It is expensive, noisy and polluted.",
+     "I'd like a medium-sized town near the coast, with the advantages of both."
+    ]
+   },
+   {
+    "id": 15,
+    "tema": "You will hear three questions about learning from mistakes.",
+    "puntos": [
+     "a mistake you made",
+     "fear of mistakes",
+     "feedback"
+    ],
+    "preguntas": [
+     "Can you tell me about a mistake that taught you something?",
+     "Why are some people afraid of making mistakes?",
+     "Is it better to receive feedback in public or in private?"
+    ],
+    "modelos": [
+     "Once I chose the wrong course and lost a year, but I learned to ask for advice first.",
+     "Because they worry about what others think about them.",
+     "In private, because it is less embarrassing and people listen better."
+    ]
+   },
+   {
+    "id": 16,
+    "tema": "You will hear three questions about music.",
+    "puntos": [
+     "your taste",
+     "live concerts",
+     "learning an instrument"
+    ],
+    "preguntas": [
+     "What kind of music do you listen to most?",
+     "Do you enjoy going to live concerts?",
+     "Is it a good idea for children to learn an instrument?"
+    ],
+    "modelos": [
+     "I listen to pop and some jazz, especially when I'm cooking or travelling to work.",
+     "Yes, I do, because the atmosphere is special, but tickets can be very expensive.",
+     "Yes, it helps them to concentrate and to be patient, as long as they enjoy it."
+    ]
+   },
+   {
+    "id": 17,
+    "tema": "You will hear three questions about pets.",
+    "puntos": [
+     "having a pet",
+     "pets in flats",
+     "choosing an animal"
+    ],
+    "preguntas": [
+     "Have you ever had a pet, or would you like one?",
+     "Is it fair to keep a dog in a small flat?",
+     "What should people think about before they get a pet?"
+    ],
+    "modelos": [
+     "We had a cat when I was a child, and I would love to have another one.",
+     "It can be fair if the owner takes the dog out three or four times a day, but a garden is better.",
+     "They should think about the cost, the time and who will look after it on holiday."
+    ]
+   },
+   {
+    "id": 18,
+    "tema": "You will hear three questions about films and television.",
+    "puntos": [
+     "your favourites",
+     "cinema or home",
+     "violence on screen"
+    ],
+    "preguntas": [
+     "What kind of films or series do you enjoy most?",
+     "Do you prefer watching films at the cinema or at home?",
+     "Is there too much violence on television?"
+    ],
+    "modelos": [
+     "I enjoy detective series because I like trying to guess who did it.",
+     "At home, because it is cheaper and I can stop the film when I want, but the cinema has a better atmosphere.",
+     "In some programmes, yes. I think children should not watch them without an adult."
+    ]
+   },
+   {
+    "id": 19,
+    "tema": "You will hear three questions about money.",
+    "puntos": [
+     "saving",
+     "spending habits",
+     "teaching children"
+    ],
+    "preguntas": [
+     "Are you good at saving money?",
+     "What do you spend most of your money on?",
+     "At what age should children learn about money?"
+    ],
+    "modelos": [
+     "Not really. I save a little every month, but I often spend it on small things.",
+     "Mostly on rent and food, and then on trips with my friends.",
+     "From about seven or eight, when they can understand that things cost money and that you can't buy everything."
+    ]
+   },
+   {
+    "id": 20,
+    "tema": "You will hear three questions about your first job.",
+    "puntos": [
+     "what you did",
+     "what you learned",
+     "advice for young people"
+    ],
+    "preguntas": [
+     "What was your first job, or what would you like it to be?",
+     "What can young people learn from a first job?",
+     "Should students work while they are studying?"
+    ],
+    "modelos": [
+     "I worked in a clothes shop on Saturdays, folding shirts and helping customers.",
+     "They learn to be on time, to work in a team and to be polite to people.",
+     "A few hours a week is good, but if they work too much, their marks can suffer."
+    ]
+   },
+   {
+    "id": 21,
+    "tema": "You will hear three questions about festivals and traditions.",
+    "puntos": [
+     "a festival you like",
+     "tourists",
+     "keeping traditions alive"
+    ],
+    "preguntas": [
+     "Is there a festival in your country that you really enjoy?",
+     "Do festivals change when many tourists come?",
+     "How can we keep traditions alive?"
+    ],
+    "modelos": [
+     "I love the spring fair in my town, with its music, costumes and food in the street.",
+     "Yes, sometimes they become more commercial, and local people can't enjoy them as much.",
+     "Schools can teach children about them, and families can celebrate together every year."
+    ]
+   },
+   {
+    "id": 22,
+    "tema": "You will hear three questions about technology at home.",
+    "puntos": [
+     "devices you use",
+     "family time",
+     "problems"
+    ],
+    "preguntas": [
+     "Which devices do you use most at home?",
+     "Does technology bring families together or separate them?",
+     "What problems can modern technology cause?"
+    ],
+    "modelos": [
+     "I use my phone and my laptop all the time, and a smart speaker for music.",
+     "Both. We can video call relatives, but at dinner everyone is sometimes looking at a screen.",
+     "People can depend on it too much, and when it breaks, they don't know what to do."
+    ]
+   },
+   {
+    "id": 23,
+    "tema": "You will hear three questions about gardens and nature.",
+    "puntos": [
+     "spending time outside",
+     "green spaces in cities",
+     "growing food"
+    ],
+    "preguntas": [
+     "How often do you spend time in nature?",
+     "Why are parks important in a city?",
+     "Would you like to grow your own vegetables?"
+    ],
+    "modelos": [
+     "Almost every weekend. I walk in the hills near my town to clear my head.",
+     "They give people a place to relax and exercise, and they make the air cleaner.",
+     "Yes, I would, but I only have a small balcony, so maybe tomatoes and herbs."
+    ]
+   },
+   {
+    "id": 24,
+    "tema": "You will hear three questions about memory and photographs.",
+    "puntos": [
+     "taking photos",
+     "old photos",
+     "remembering things"
+    ],
+    "preguntas": [
+     "Do you take a lot of photos?",
+     "Do you ever look at old photographs? Why?",
+     "What do you do to remember important things?"
+    ],
+    "modelos": [
+     "Yes, mostly with my phone, but I rarely look at them again.",
+     "Yes, with my family at Christmas. We laugh about old haircuts and clothes.",
+     "I write lists and set alarms on my phone, because otherwise I forget everything."
+    ]
+   },
+   {
+    "id": 25,
+    "tema": "You will hear three questions about weekends.",
+    "puntos": [
+     "a typical weekend",
+     "rest or activity",
+     "the perfect weekend"
+    ],
+    "preguntas": [
+     "What do you usually do at the weekend?",
+     "Do you prefer a relaxing weekend or a busy one?",
+     "What would be your perfect weekend?"
+    ],
+    "modelos": [
+     "On Saturday I do the shopping and clean the flat, and on Sunday I meet my friends for lunch.",
+     "After a busy week I prefer a quiet one, but I also like to go out a little.",
+     "A trip to the mountains with good weather, a nice meal and no alarm clock."
+    ]
+   }
+  ],
+  "p3": [
+   {
+    "id": 1,
+    "mensaje": "Hi, it's Marta. I'd like to join a gym, but I work until six and I don't want to spend a lot. Which one should I choose?",
+    "titulo_tarjeta": "Gym options near the office",
+    "tarjeta": "FitCentral - open 6:00-23:00; 45 euros per month; big pool; crowded after work.\nPowerBox - open 7:00-21:00; 30 euros per month; no pool; small and quiet.\nHealthy Corner - open 8:00-20:00; 25 euros per month; only classes, no machines; need to book.",
+    "alt": "Information card comparing three gyms by opening times, price and facilities.",
+    "modelo": "Hi Marta. I'd choose PowerBox. It's open until nine, so you can go after work, and it costs only thirty euros. It has no pool, but it's quiet. FitCentral is too expensive and crowded, and Healthy Corner closes at eight. Hope it helps!"
+   },
+   {
+    "id": 2,
+    "mensaje": "Hello, it's Tom. My parents are visiting for a weekend and they love history. What can I do with them?",
+    "titulo_tarjeta": "Weekend in the city",
+    "tarjeta": "Old Castle - Saturday and Sunday; guided tour at 11:00 and 16:00; 12 euros; many steps.\nCity Museum - closed on Sunday; free on Saturday; audio guide in English.\nRiver Cruise - Sunday only, 14:00; 20 euros; includes a drink; no history commentary.",
+    "alt": "Information card with three activities, days and prices.",
+    "modelo": "Hi Tom. I'd take them to the castle on Saturday morning for the guided tour. In the afternoon you could go to the museum, because it is free on Saturday. The cruise is nice, but it has no history, so I'd skip it unless they want to relax."
+   },
+   {
+    "id": 3,
+    "mensaje": "Hi, Lucia here. I need a course to improve my Excel for work. Time is limited. What do you suggest?",
+    "titulo_tarjeta": "Excel courses",
+    "tarjeta": "Online Express - 4 weeks; videos only; 40 euros; you can start any day.\nEvening Classroom - 8 weeks; Tuesday and Thursday 19:00-21:00; 180 euros; teacher support.\nWeekend Intensive - 2 Saturdays, 9:00-15:00; 90 euros; certificate at the end.",
+    "alt": "Information card with three Excel courses and their duration and price.",
+    "modelo": "Hi Lucia. I'd choose the Weekend Intensive. It's only two Saturdays, so it doesn't affect your work. You get a certificate, and it's not too expensive. The online course is cheaper, but you wouldn't have a teacher to ask."
+   },
+   {
+    "id": 4,
+    "mensaje": "Hello, it's Jorge. We want to book a restaurant for my sister's birthday. There will be eight of us, one is vegetarian.",
+    "titulo_tarjeta": "Restaurants",
+    "tarjeta": "La Terraza - tables for up to 6; vegetarian menu; garden; no bookings after 21:00.\nCasa Pepe - tables for 10; traditional meat dishes; one vegetarian option; 25 euros per person.\nGreen Table - tables for 8-12; vegetarian and meat menu; 30 euros per person; live music on Fridays.",
+    "alt": "Information card with three restaurants and their capacity and menus.",
+    "modelo": "Hi Jorge. I'd book Green Table. It has space for eight, it has options for the vegetarian and the others, and it's only five euros more than Casa Pepe. La Terraza is too small. If your sister likes music, choose a Friday."
+   },
+   {
+    "id": 5,
+    "mensaje": "Hi, it's Ana. I want to start running but I'm not very fit. Any advice about where to begin?",
+    "titulo_tarjeta": "Running programmes",
+    "tarjeta": "Couch Plan - 8 weeks; three short sessions per week; free app; for beginners.\nRunning Club - Saturdays 9:00; groups by level; 5 euros per session; meet new people.\nMarathon Training - 16 weeks; five sessions per week; for experienced runners.",
+    "alt": "Information card with three running programmes.",
+    "modelo": "Hi Ana. I'd start with the Couch Plan because it's for beginners and it's free. After a month you could try the Running Club to meet other people. The marathon plan is far too hard for now."
+   },
+   {
+    "id": 6,
+    "mensaje": "Hello, Peter here. My laptop is old and I need a new one for studying and some video calls. I have around six hundred euros.",
+    "titulo_tarjeta": "Laptops",
+    "tarjeta": "Model A - 550 euros; 8 hours battery; light; good camera; 256 GB storage.\nModel B - 800 euros; powerful; heavy; 4 hours battery; for games.\nModel C - 450 euros; 5 hours battery; basic camera; slow when many programmes are open.",
+    "alt": "Information card with three laptops and their price and features.",
+    "modelo": "Hi Peter. Model A is the best for you. It fits your budget, the battery lasts all day and it has a good camera for calls. Model B is too expensive and heavy, and Model C would be slow for studying."
+   },
+   {
+    "id": 7,
+    "mensaje": "Hi, it's Sara. I'm looking for a place to stay for three nights in Lisbon. I'd like something central and not too noisy.",
+    "titulo_tarjeta": "Accommodation in Lisbon",
+    "tarjeta": "Hotel Centro - city centre; 90 euros per night; breakfast included; on a busy street.\nHostel Alfama - old town; 25 euros per night; shared rooms; parties on weekends.\nApartment Sul - 20 minutes by metro; 60 euros per night; quiet; kitchen.",
+    "alt": "Information card with three accommodations and their locations and prices.",
+    "modelo": "Hi Sara. I'd go for the apartment. It's quiet, it has a kitchen to save money and the metro is easy. The hotel is central but noisy and expensive, and the hostel has parties, so you wouldn't sleep well."
+   },
+   {
+    "id": 8,
+    "mensaje": "Hello, it's David. I'd like to learn to play an instrument, but I only have free time in the evening. Which is easiest?",
+    "titulo_tarjeta": "Instruments",
+    "tarjeta": "Guitar - easy start with songs; many online lessons; some noise.\nPiano - needs space; headphones available; slow at the beginning.\nDrums - very noisy; needs a special room; expensive.",
+    "alt": "Information card with three musical instruments and their advantages and problems.",
+    "modelo": "Hi David. I'd choose the guitar. You can play simple songs quickly, and there are lots of free lessons online. The piano takes longer and the drums are too noisy for the evening."
+   },
+   {
+    "id": 9,
+    "mensaje": "Hi, Clara here. We need to choose a gift for our team leader who is leaving. We have about fifty euros.",
+    "titulo_tarjeta": "Gift ideas",
+    "tarjeta": "Gift card for a bookshop - 50 euros; flexible; impersonal.\nPhoto album with messages from the team - 35 euros; needs one week to prepare; personal.\nBottle of wine and chocolates - 45 euros; quick; she doesn't drink alcohol.",
+    "alt": "Information card with three gift options and their cost.",
+    "modelo": "Hi Clara. I'd choose the photo album. It's personal and cheaper, and everybody can write a message. We need to start this week. The wine isn't a good idea because she doesn't drink, and the gift card is a bit cold."
+   },
+   {
+    "id": 10,
+    "mensaje": "Hello, it's Carlos. I want to move closer to work. Which neighbourhood would you recommend?",
+    "titulo_tarjeta": "Neighbourhoods near the office",
+    "tarjeta": "Riverside - 10 minutes by bike; rent 900 euros; parks and cafes; difficult parking.\nNorth Town - 25 minutes by bus; rent 650 euros; supermarkets; quiet.\nOld Quarter - 5 minutes on foot; rent 1100 euros; noisy; many bars.",
+    "alt": "Information card with three neighbourhoods and the rent and commuting time.",
+    "modelo": "Hi Carlos. I'd look in Riverside. It's close enough to go by bike, there are parks, and the rent is reasonable. The Old Quarter is too noisy and expensive, and North Town is cheaper but the journey is long."
+   },
+   {
+    "id": 11,
+    "mensaje": "Hi, it's Nora. I'd like to volunteer for a few hours a week. What would suit someone who likes animals?",
+    "titulo_tarjeta": "Volunteering",
+    "tarjeta": "Animal Shelter - Saturdays 10:00-14:00; walk dogs and clean cages; no experience needed.\nOld People's Home - weekday afternoons; talk and play games with residents.\nBeach Clean-up - first Sunday of each month; bring gloves; large group.",
+    "alt": "Information card with three volunteering opportunities.",
+    "modelo": "Hi Nora. The animal shelter is perfect for you. It's on Saturdays, so it's easy to fit in, and you don't need experience. The beach clean-up is only once a month, so it wouldn't be regular."
+   },
+   {
+    "id": 12,
+    "mensaje": "Hello, Alex here. I want to buy a bike for commuting every day, about eight kilometres each way.",
+    "titulo_tarjeta": "Bikes",
+    "tarjeta": "City Bike - 300 euros; basket and lights; heavy; one gear.\nFold Bike - 480 euros; folds to fit on the train; light; small wheels.\nRoad Bike - 700 euros; very fast; no lights or mudguards; for sport.",
+    "alt": "Information card with three bikes and their features.",
+    "modelo": "Hi Alex. For eight kilometres I'd buy the folding bike. It is light and you can take it on the train if it rains. The city bike is cheap but heavy, and the road bike is expensive and not made for daily use."
+   },
+   {
+    "id": 13,
+    "mensaje": "Hi, it's Julia. I want to start a language exchange to practise English. What do you think is best?",
+    "titulo_tarjeta": "Ways to practise speaking",
+    "tarjeta": "Online tutor - 20 euros per hour; flexible; one-to-one; corrections.\nConversation club - free; Wednesdays at the library; groups of six; friendly.\nLanguage app - 10 euros per month; chat with strangers; any time; no corrections.",
+    "alt": "Information card with three ways to practise speaking.",
+    "modelo": "Hi Julia. I'd go to the conversation club because it's free and you speak with real people every week. If you want corrections, you could also book one tutor lesson a month."
+   },
+   {
+    "id": 14,
+    "mensaje": "Hello, it's Miguel. Our family wants a day trip on Saturday with two children, aged five and eight.",
+    "titulo_tarjeta": "Day trips",
+    "tarjeta": "Adventure Park - 2 hours by car; tree climbing from age 6; 25 euros per adult; picnic area.\nFarm Visit - 40 minutes away; feed animals; 10 euros per person; indoor area if it rains.\nMountain Train - leaves at 8:00; 3 hours each way; 30 euros per person; long for children.",
+    "alt": "Information card with three day trips.",
+    "modelo": "Hi Miguel. I'd choose the farm. It is close, it is cheap and both children can do the activities, even if it rains. The adventure park is too far, and the youngest couldn't climb. The train is too long."
+   },
+   {
+    "id": 15,
+    "mensaje": "Hi, Beth here. I need a quiet place to study for my exams. Where do you recommend?",
+    "titulo_tarjeta": "Study spaces",
+    "tarjeta": "Public Library - 9:00-21:00; silent; free; sometimes full; no food.\nCoffee Shop - open late; noisy music; free Wi-Fi; you must buy a drink.\nUniversity Study Hall - 24 hours; free for students; computers; some noise at night.",
+    "alt": "Information card with three places to study.",
+    "modelo": "Hi Beth. I'd go to the public library. It's silent, free and open until nine. I'd arrive early to find a seat. The coffee shop is too noisy and you'd spend money on drinks."
+   },
+   {
+    "id": 16,
+    "mensaje": "Hi, it's Laura. I need a new mobile phone plan. I use a lot of data for videos, but I rarely make calls. What would you choose?",
+    "titulo_tarjeta": "Mobile phone plans",
+    "tarjeta": "Plan Basic - 12 euros per month; 5 GB of data; unlimited calls; no contract.\nPlan Max - 30 euros per month; unlimited data; 24-month contract; free phone insurance.\nPlan Smart - 20 euros per month; 40 GB of data; 12-month contract; you can change it every month.",
+    "alt": "Information card comparing three mobile phone plans by price, data and contract.",
+    "modelo": "Hi Laura. I'd choose Plan Smart. Forty gigabytes is plenty for videos, and it costs twenty euros. The contract is only one year, and you can change the plan. Plan Basic has too little data, and Plan Max is too expensive for someone who doesn't phone much."
+   },
+   {
+    "id": 17,
+    "mensaje": "Hello, it's Dan. My brother and I want to rent a car for a week in Scotland. We are on a budget but we need space for luggage.",
+    "titulo_tarjeta": "Car rental",
+    "tarjeta": "SpeedyCars - 35 euros per day; small car; airport pickup; extra charge for a second driver.\nFamilyWheels - 50 euros per day; large car; second driver free; office in town, 20 minutes from the station.\nEcoRent - 42 euros per day; electric car; medium size; few charging points in the countryside.",
+    "alt": "Information card with three car rental companies and their prices and conditions.",
+    "modelo": "Hi Dan. I'd choose SpeedyCars. It's the cheapest, and the airport pickup is easy. EcoRent is a nice idea, but there are few charging points in the countryside, and FamilyWheels is too expensive. A small car should be enough, and you can pay a little extra for the second driver."
+   },
+   {
+    "id": 18,
+    "mensaje": "Hi, Nuria here. It's my daughter's seventh birthday next month and I need a place for twelve children. Any ideas?",
+    "titulo_tarjeta": "Children's party venues",
+    "tarjeta": "Bounce Land - 150 euros for two hours; indoor trampolines; snacks included; very noisy.\nCity Park Pavilion - 60 euros; outdoor space; bring your own food; no shelter if it rains.\nPottery Studio - 10 euros per child; children paint a cup; maximum ten children; quiet and creative.",
+    "alt": "Information card with three birthday party venues and their prices and conditions.",
+    "modelo": "Hi Nuria. I'd book Bounce Land. The children will love the trampolines, and the food is included, so you won't have to cook. It's more expensive, but there's no problem with the weather. The pottery studio only takes ten children, and the park is risky if it rains."
+   },
+   {
+    "id": 19,
+    "mensaje": "Hello, it's Pablo. I'd like to go somewhere warm for a week in February, but I don't want to spend more than a thousand euros.",
+    "titulo_tarjeta": "Winter sun destinations",
+    "tarjeta": "Canary Islands - 3-hour flight; hotel with breakfast; 800 euros; sunny and about 22 degrees.\nEgypt - 5-hour flight; all-inclusive resort; 950 euros; very hot, long transfer from the airport.\nThailand - 12-hour flight; cheap hotels and food; 1,400 euros in total; very different culture.",
+    "alt": "Information card with three holiday destinations and their flight time and cost.",
+    "modelo": "Hi Pablo. I'd go to the Canary Islands. The flight is short, the weather is pleasant and it costs eight hundred euros, so you stay under your budget. Thailand sounds great, but it is far and expensive. Egypt is hotter, but the transfer is tiring."
+   },
+   {
+    "id": 20,
+    "mensaje": "Hi, it's Irene. I'm moving to a new city for work and I'm looking for a room in a shared flat. What do you think?",
+    "titulo_tarjeta": "Rooms to rent",
+    "tarjeta": "Room A - 400 euros; near the office; three flatmates; no living room.\nRoom B - 330 euros; 40 minutes by bus; large flat with a balcony; two quiet flatmates.\nRoom C - 480 euros; city centre; own bathroom; bills included; single-year contract.",
+    "alt": "Information card with three rooms and their rent and location.",
+    "modelo": "Hi Irene. I'd take Room C if you can afford it, because the bills are included and you have your own bathroom. But if you want to save, Room B is good, although the bus takes forty minutes. I wouldn't choose Room A because of the missing living room."
+   },
+   {
+    "id": 21,
+    "mensaje": "Hello, Raul here. I never have time to go to the supermarket. Should I try a home delivery service?",
+    "titulo_tarjeta": "Grocery delivery",
+    "tarjeta": "FreshBox - 6 euros delivery; choose a time slot; fresh fruit and vegetables; orders over 40 euros.\nQuickMart - 2 euros delivery; arrives in 30 minutes; small selection; higher prices.\nLocal Farm Basket - free delivery on Fridays only; local products; you cannot choose what comes in the basket.",
+    "alt": "Information card with three grocery delivery services and their prices and conditions.",
+    "modelo": "Hi Raul. I'd choose FreshBox. You choose when it arrives, and the fruit and vegetables are good quality. The delivery costs six euros, but that is cheaper than your time. QuickMart is too expensive, and with the farm basket you can't choose your food."
+   },
+   {
+    "id": 22,
+    "mensaje": "Hi, it's Clara. My son is ten and I'd like him to do something in July. I work until five, so I need something full-time.",
+    "titulo_tarjeta": "Summer camps",
+    "tarjeta": "Sports Camp - 9:00-17:00; football, swimming and tennis; 120 euros per week; lunch included.\nScience Camp - 9:00-14:00; experiments and robots; 90 euros per week; no lunch.\nNature Camp - one week away from home; hiking and camping; 250 euros; children must be eleven.",
+    "alt": "Information card with three summer camps and their schedule, price and age limits.",
+    "modelo": "Hi Clara. The sports camp seems to be the best one. It lasts until five, so it matches your timetable, and lunch is included. It's a bit more expensive than the science camp, but that finishes at two. Your son is too young for the nature camp."
+   },
+   {
+    "id": 23,
+    "mensaje": "Hello, it's Hugo. I'd like to subscribe to a streaming service, but I don't want to pay for something I won't use.",
+    "titulo_tarjeta": "Streaming services",
+    "tarjeta": "StreamOne - 8 euros per month; with adverts; thousands of films; one screen only.\nWatchMore - 14 euros per month; no adverts; four screens; downloads for travelling.\nSportPlus - 20 euros per month; live matches only; very few films; cancel at any time.",
+    "alt": "Information card with three streaming services and their price and features.",
+    "modelo": "Hi Hugo. Unless you only watch football, I'd choose StreamOne. It's cheap and has plenty of films. The adverts can be annoying, but you can put up with them. WatchMore is nicer, though you'd pay almost double. SportPlus is only for sport fans."
+   },
+   {
+    "id": 24,
+    "mensaje": "Hi, it's Marina. I'd like to take painting classes, but I only have Saturday mornings free. Can you help me choose?",
+    "titulo_tarjeta": "Art classes",
+    "tarjeta": "Studio Luz - Saturdays 10:00-12:00; small groups; 60 euros per month; materials not included.\nCity Art School - Tuesday evenings; 40 euros per month; large group; materials included.\nOnline Painter - videos you can watch at any time; 15 euros per month; no feedback from a teacher.",
+    "alt": "Information card with three art classes and their schedules and prices.",
+    "modelo": "Hi Marina. Studio Luz fits your Saturday mornings, and the small groups mean the teacher can help you. It's the most expensive, and you'll have to buy your own paints. The art school is on Tuesdays, so it doesn't work, and the online course has no teacher."
+   },
+   {
+    "id": 25,
+    "mensaje": "Hello, it's Oscar. I have to travel to Madrid for a meeting on Monday at nine. What is the best way to go?",
+    "titulo_tarjeta": "Travelling to Madrid",
+    "tarjeta": "Train - 3 hours; 55 euros; leaves at 6:00; comfortable, you can work on the way.\nPlane - 1 hour; 90 euros; leaves at 7:30; the airport is far from the centre.\nCoach - 6 hours; 25 euros; leaves at 22:00 on Sunday; you cannot sleep well.",
+    "alt": "Information card with three ways to travel to Madrid and their times and prices.",
+    "modelo": "Hi Oscar. I'd take the train. It leaves early, so you arrive in time, and you can prepare the meeting on board. It costs less than the plane, and the station is in the centre. The coach is cheap, but you would arrive tired."
+   }
+  ],
+  "p4": [
+   {
+    "id": 1,
+    "enunciado": "Some people think that children should have mobile phones from a young age. Others think they should wait until they are teenagers.",
+    "postura_a": "Phones help parents to contact children and keep them safe.",
+    "postura_b": "Young children need to play and talk to others, not look at screens.",
+    "modelo": "Some people say that phones keep children safe, because parents can call them at any moment. That is a good point. However, young children can become addicted to screens and play less. In my opinion, it is better to wait until twelve, and before that give them a simple phone for emergencies."
+   },
+   {
+    "id": 2,
+    "enunciado": "Some people believe that cities should ban cars from the centre. Others think this would be a mistake.",
+    "postura_a": "Without cars, there is less pollution and more space for people.",
+    "postura_b": "Shops would lose customers and old people would find it difficult to move.",
+    "modelo": "On the one hand, a city centre without cars is cleaner and quieter. On the other hand, some people can't walk far, and shops could suffer. I think the best solution is to ban cars in some streets and improve public transport, so that everyone can arrive easily."
+   },
+   {
+    "id": 3,
+    "enunciado": "Some people think that university education should be free. Others think students should pay.",
+    "postura_a": "Free education gives everybody the same opportunities.",
+    "postura_b": "Paying makes students value their studies and avoids waste of public money.",
+    "modelo": "Many people think that free education is fairer, because families with less money can also study. However, others say that when students pay, they take it more seriously. I believe that studies should be almost free, but students must pass their exams to keep the help."
+   },
+   {
+    "id": 4,
+    "enunciado": "Some people say that it is better to live in the countryside. Others prefer the city.",
+    "postura_a": "The countryside is calmer, healthier and cheaper.",
+    "postura_b": "Cities offer more jobs, culture and transport.",
+    "modelo": "The countryside has clean air and low prices, which is attractive for families. But in a city you find more work and things to do. Personally, I would prefer the city while I'm young and move to a quieter place later."
+   },
+   {
+    "id": 5,
+    "enunciado": "Some employers want staff to work four days a week. Others think this is not a good idea.",
+    "postura_a": "A shorter week makes people happier and more productive.",
+    "postura_b": "Many businesses need to be open five days and would have problems with timetables.",
+    "modelo": "A four-day week can reduce stress, and people often work better when they are rested. But some companies, like shops, need staff every day. I think it is a good idea if it is flexible and each company adapts it to its needs."
+   },
+   {
+    "id": 6,
+    "enunciado": "Some people think that homework is necessary. Others think children should not have homework.",
+    "postura_a": "Homework helps students to practise and to learn to organise their time.",
+    "postura_b": "Children are tired after school and need free time with family and friends.",
+    "modelo": "Homework can help to remember what was learned in class. On the other hand, too much work makes children tired. I think a small amount, around thirty minutes, is a good balance."
+   },
+   {
+    "id": 7,
+    "enunciado": "Some people believe that shopping online is better than going to the shops. Others disagree.",
+    "postura_a": "Online shopping saves time and usually has lower prices.",
+    "postura_b": "In shops you can try things and the local economy is supported.",
+    "modelo": "Online shopping is quick and often cheaper, so I understand why people like it. However, small shops need customers, and when you buy clothes you want to try them. I would buy online things that I know well, and go to shops for the rest."
+   },
+   {
+    "id": 8,
+    "enunciado": "Some people say that tourism is good for a town. Others say it causes more problems than benefits.",
+    "postura_a": "Tourists bring money and create jobs.",
+    "postura_b": "Tourism makes housing expensive and the town crowded and noisy.",
+    "modelo": "Tourism brings jobs and money, which is very important in small towns. However, residents can have problems with high rents and noise. In my view, towns should limit the number of tourist flats to protect the people who live there."
+   },
+   {
+    "id": 9,
+    "enunciado": "Some people think that everyone should learn to cook at school. Others think it is the parents' job.",
+    "postura_a": "Cooking at school helps children to eat well and be independent.",
+    "postura_b": "School time should be for academic subjects, and parents can teach at home.",
+    "modelo": "A cooking class would give all children the same basic skills, even if their parents do not cook. But the school day is already full of subjects. I think a short course in the last years of school would be a good compromise."
+   },
+   {
+    "id": 10,
+    "enunciado": "Some people think that museums should be free. Others believe visitors should pay.",
+    "postura_a": "Free museums allow everyone to enjoy culture.",
+    "postura_b": "Museums need money to keep their collections and pay staff.",
+    "modelo": "If museums are free, more people visit them, and that is good for education. However, they need money. A good solution would be free entry one day a week and a normal ticket on the other days."
+   },
+   {
+    "id": 11,
+    "enunciado": "Some people say that robots and computers will make most jobs disappear. Others think they will create new jobs.",
+    "postura_a": "Machines can do many tasks faster and cheaper than people.",
+    "postura_b": "New technology always creates new kinds of work.",
+    "modelo": "Some jobs, like those in factories, are already done by machines, so people worry. But new jobs appear, for example in programming and repairs. I believe that workers will need to keep learning, and governments should offer training."
+   },
+   {
+    "id": 12,
+    "enunciado": "Some people believe that young people should live with their parents until they marry. Others think they should leave home early.",
+    "postura_a": "Living at home saves money and the family helps each other.",
+    "postura_b": "Living alone teaches independence and responsibility.",
+    "modelo": "Staying at home is cheaper, especially when houses are expensive. But leaving home helps you to learn to manage your money and your time. I think it is best to leave when you have a stable job, even if you share a flat."
+   },
+   {
+    "id": 13,
+    "enunciado": "Some people think that animals should not be kept in zoos. Others say zoos are important.",
+    "postura_a": "Animals are not free in zoos and they can suffer.",
+    "postura_b": "Zoos protect endangered species and educate children.",
+    "modelo": "It is sad to see big animals in small spaces. However, many zoos help to save species that would disappear. I think zoos are acceptable if they are large, they take care of the animals and they work on conservation."
+   },
+   {
+    "id": 14,
+    "enunciado": "Some people say that the best way to relax is to do nothing. Others think it is better to do an activity.",
+    "postura_a": "Resting and doing nothing allows the mind to recover.",
+    "postura_b": "Doing a hobby, like sport or painting, is more satisfying than lying on the sofa.",
+    "modelo": "Sometimes after a hard week I just want to lie on the sofa, and that is fine. But activities like walking give me more energy. I'd say a mix of both works best: rest on Saturday and do something active on Sunday."
+   },
+   {
+    "id": 15,
+    "enunciado": "Some people think that it is better to travel with a tour group. Others prefer to travel alone or with friends.",
+    "postura_a": "A tour group is organised, safe and you don't need to plan anything.",
+    "postura_b": "Travelling independently gives you freedom to choose where to go.",
+    "modelo": "With a group, everything is arranged and you can relax. But you have little free time and you can't change the plan. I prefer to travel with a friend, because we can decide each day and spend more time in the places we like."
+   },
+   {
+    "id": 16,
+    "enunciado": "Some people think that students should wear a school uniform. Others think they should wear their own clothes.",
+    "postura_a": "Uniforms make all students equal and save parents time and money.",
+    "postura_b": "Clothes are a way of expressing personality and uniforms can be uncomfortable.",
+    "modelo": "Supporters of uniforms say that they stop children from comparing expensive clothes, and mornings are easier. However, other people argue that young people need to express who they are. In my opinion, a simple uniform is better, because it avoids pressure, and students can still show their personality with their hobbies and ideas."
+   },
+   {
+    "id": 17,
+    "enunciado": "Some people believe that we will soon stop using cash completely. Others think cash will always be necessary.",
+    "postura_a": "Cards and phones are faster, safer and more hygienic.",
+    "postura_b": "Cash works without electricity or internet, and some people, like older people, find cards difficult.",
+    "modelo": "Paying by card is quick and you don't have to carry coins. However, if the system fails, you can't buy anything, and some older people feel lost without cash. I think we will use less cash in the future, but shops should always accept it, so that nobody is left out."
+   },
+   {
+    "id": 18,
+    "enunciado": "Some people say that governments should spend money on space exploration. Others think the money should be used on Earth.",
+    "postura_a": "Space research leads to new technology and inspires young people.",
+    "postura_b": "There are more urgent problems, such as hunger, hospitals and climate change.",
+    "modelo": "Space programmes have given us useful things, like satellites for weather forecasts. On the other hand, many people still need food and medical care here on Earth. I believe governments should spend most of their money on basic needs, and leave space research to a smaller budget shared between several countries."
+   },
+   {
+    "id": 19,
+    "enunciado": "Some people think that electric cars are the answer to pollution. Others are not so sure.",
+    "postura_a": "Electric cars produce no fumes in the streets and are cheaper to run.",
+    "postura_b": "They are expensive, batteries are difficult to recycle and electricity is not always clean.",
+    "modelo": "Electric cars make city air cleaner and cost less to use every month. However, they are expensive to buy, and making batteries also damages the environment. In my view, they are a good step, but not the full answer. We also need better public transport and fewer journeys by car."
+   },
+   {
+    "id": 20,
+    "enunciado": "Some people say that people should be able to retire at fifty-five. Others believe they should work until they are older.",
+    "postura_a": "After many years of work, people deserve to enjoy their free time while they are healthy.",
+    "postura_b": "People live longer now, and there would not be enough money for pensions if everyone retired early.",
+    "modelo": "I understand that people want to rest after thirty years of work, especially in tiring jobs. But we live longer, and pensions cost a lot of money. I think the age should depend on the job. A builder could retire earlier than an office worker, and everyone should have the choice to work part-time."
+   },
+   {
+    "id": 21,
+    "enunciado": "Some people think that public libraries are no longer necessary. Others say they are still important.",
+    "postura_a": "Information is now available online, and most books can be read on a tablet.",
+    "postura_b": "Libraries offer free books, quiet places to study and activities for the community.",
+    "modelo": "It is true that we can find almost anything on the internet. Even so, libraries are free for everyone, including people who can't afford a tablet, and they organise activities for children. I think they are still important, but they need to change, for example by offering computers and courses as well as books."
+   },
+   {
+    "id": 22,
+    "enunciado": "Some people believe that famous sports players earn too much money. Others think they deserve their salaries.",
+    "postura_a": "Nurses and teachers do more important work and earn far less.",
+    "postura_b": "Players have short careers, work very hard and bring huge profits to their clubs.",
+    "modelo": "It seems unfair that a footballer earns in a week what a nurse earns in ten years. However, players only have a few good years, and clubs make a lot of money from them. Personally, I think it is a market question, but the state should help to pay teachers and nurses better."
+   },
+   {
+    "id": 23,
+    "enunciado": "Some people think that buying second-hand clothes is better than buying new ones. Others prefer new clothes.",
+    "postura_a": "Second-hand clothes are cheaper and help to reduce waste.",
+    "postura_b": "New clothes are clean, fit better and you can choose exactly what you want.",
+    "modelo": "Second-hand clothes cost less, and reusing them is good for the planet. On the other hand, it takes time to find the right size and style, and some people don't like wearing things from others. I think a mix is ideal: I buy basics and coats second-hand, and new clothes for special occasions."
+   },
+   {
+    "id": 24,
+    "enunciado": "Some people say that young people should take a year off before university. Others think they should continue studying straight away.",
+    "postura_a": "A gap year helps students to travel, work and decide what they really want to study.",
+    "postura_b": "After a break it can be hard to start studying again, and friends will be ahead of them.",
+    "modelo": "A year off can teach you to be independent and help you to choose the right degree. But some students lose the study habit, and a year of travelling costs money. I think a gap year is a good idea if the student has a clear plan, such as working or volunteering."
+   },
+   {
+    "id": 25,
+    "enunciado": "Some people think that classes at university should be online. Others believe students should always attend in person.",
+    "postura_a": "Online classes save travel time and money, and students can learn from home.",
+    "postura_b": "In person, students meet people, ask questions easily and stay more motivated.",
+    "modelo": "Online lessons are convenient, especially for people who live far away or work. Nevertheless, it is harder to concentrate at home, and you miss the social side of student life. In my opinion, the best option is a combination, with lectures online and practical classes and discussions at the university."
+   }
+  ]
+ }
+}

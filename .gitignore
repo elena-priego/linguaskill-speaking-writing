@@ -1,0 +1,25 @@
+# entorno y modelos (se recrean con instalar.bat)
+.venv/
+modelos/
+cache_tts/
+wheels/
+__pycache__/
+*.pyc
+
+# datos personales
+resultados/*
+!resultados/.gitkeep
+ajustes.json
+ESTADO.md
+*.wav
+
+# banco importado de Arno (uso personal, no redistribuible)
+datos/local/
+
+# herramientas del editor
+.claude/
+
+# generado por PyInstaller
+build/
+dist/
+*.spec

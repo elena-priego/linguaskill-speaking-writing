@@ -1,0 +1,308 @@
+{
+ "version": 1,
+ "fuente": "propio (ejercicios originales de Writing, formato Linguaskill General)",
+ "email": [
+  {
+   "id": 1,
+   "situacion": "You work at a language school. A student, Mr Alvarez, has emailed to say the evening course he booked has been moved from Tuesday to Thursday, and he cannot attend on that day. He asks what he can do. Write an email to Mr Alvarez.",
+   "registro": "formal",
+   "puntos": [
+    "apologise for the change",
+    "explain why the class was moved",
+    "offer him two alternatives"
+   ],
+   "modelo": "Dear Mr Alvarez,\n\nThank you for your message, and please accept my apologies for the inconvenience caused by the change of day.\n\nThe class was moved because our teacher has a medical appointment that cannot be rescheduled on Tuesdays. Unfortunately, we only found out last week.\n\nI would like to suggest two alternatives. You could join our Monday evening group, which follows exactly the same programme, or you could receive a full refund for the remaining sessions. Please let me know which option suits you best.\n\nYours sincerely,\nLaura Ferrer\nStudent Services"
+  },
+  {
+   "id": 2,
+   "situacion": "Your friend Marta is organising a surprise party for her sister next month and has sent you a message asking if you can help with the preparations and what you could bring. Write an email to Marta.",
+   "registro": "informal",
+   "puntos": [
+    "say you would love to help",
+    "suggest something you could prepare or bring",
+    "ask about the date and time"
+   ],
+   "modelo": "Hi Marta,\n\nThanks for your message! What a lovely idea. I would love to help, and I will keep it a secret, I promise.\n\nI was thinking I could make a big chocolate cake, since you know how much your sister loves them. I could also bring some speakers and a playlist of her favourite songs, if that is useful.\n\nBy the way, could you remind me of the exact date and time? I need to check my work calendar so I can arrange everything.\n\nLet me know what else you need!\n\nSpeak soon,\nClara"
+  },
+  {
+   "id": 3,
+   "situacion": "You recently bought a pair of wireless headphones online. They arrived yesterday, but the left earpiece does not work. You have found the contact address of the company's customer service department. Write an email to the company.",
+   "registro": "formal",
+   "puntos": [
+    "explain what you bought and the problem",
+    "say what you have already tried",
+    "ask what you would like them to do"
+   ],
+   "modelo": "Dear Sir or Madam,\n\nI am writing to complain about a pair of SoundMax wireless headphones, order number 48213, which I received yesterday.\n\nUnfortunately, the left earpiece produces no sound at all. I have charged both earpieces fully, reset the device twice and connected it to three different phones, but the problem persists.\n\nI would therefore like you to either send me a replacement as soon as possible or refund the full price. Please tell me how to return the faulty item.\n\nI look forward to your reply.\n\nYours faithfully,\nDaniel Ruiz"
+  },
+  {
+   "id": 4,
+   "situacion": "Your manager, Ms Collins, has asked you to write to a new colleague, Tom, who starts next Monday. He is worried because he does not know where to go on his first day. Write an email to Tom.",
+   "registro": "semi-formal",
+   "puntos": [
+    "welcome him to the team",
+    "tell him where and when to meet you",
+    "explain what he should bring"
+   ],
+   "modelo": "Hello Tom,\n\nWelcome to the team! We are all looking forward to working with you.\n\nOn Monday, please come to the main reception on the ground floor at 9 a.m. I will meet you there and show you around the building before introducing you to everyone in the department.\n\nPlease bring your passport or identity card and your bank details so that Human Resources can complete your contract. You do not need to bring a laptop, as we will give you one.\n\nIf you have any other questions before then, just ask.\n\nBest wishes,\nSara Gómez"
+  },
+  {
+   "id": 5,
+   "situacion": "You are a member of a local running club. The club secretary has written to say that the next group run has to be cancelled because of bad weather forecasts. You want to suggest an alternative. Write an email to the secretary.",
+   "registro": "semi-formal",
+   "puntos": [
+    "thank her for letting you know",
+    "propose another activity or date",
+    "offer to help tell the other members"
+   ],
+   "modelo": "Dear Helen,\n\nThanks for letting me know about the cancellation. It is a pity, but I agree that running in a storm would not be safe.\n\nI wonder if we could move the run to the following Sunday instead. If it is still raining, we could meet at the indoor sports centre and do a training session on the track. I know several members who would enjoy that.\n\nI would also be happy to contact the other members by phone, as some of the older runners do not check their email very often.\n\nKind regards,\nPablo Navarro"
+  },
+  {
+   "id": 6,
+   "situacion": "A friend of yours, Chris, is thinking about moving to your city to study at university and has asked you what life is like there, especially about accommodation and transport. Write an email to Chris.",
+   "registro": "informal",
+   "puntos": [
+    "describe the city briefly",
+    "give advice about finding a place to live",
+    "explain how to get around"
+   ],
+   "modelo": "Hi Chris,\n\nGreat news that you are thinking of coming here! You will love it. The city is lively and not too big, with lots of cafés, parks.\n\nMy advice about accommodation is to start looking early, because the best flats near the university disappear fast. Sharing with other students is much cheaper, and the university has a noticeboard with offers.\n\nGetting around is easy. Buses are frequent, and a monthly student pass costs very little. Many people also cycle, since the city is quite flat.\n\nTell me when you decide to come!\n\nAll the best,\nMarcos"
+  },
+  {
+   "id": 7,
+   "situacion": "You were due to attend a job interview at a software company on Friday, but you have just fallen ill and cannot go. You received the invitation from Mr Patel, the human resources officer. Write an email to Mr Patel.",
+   "registro": "formal",
+   "puntos": [
+    "apologise and explain the reason",
+    "ask to reschedule the interview",
+    "say when you will be available"
+   ],
+   "modelo": "Dear Mr Patel,\n\nI am writing regarding the interview scheduled for this Friday at 10 a.m. I am very sorry to inform you that I have come down with a high fever and my doctor has advised me to rest for several days.\n\nI would be extremely grateful if it were possible to reschedule the interview. I remain very interested in the position and would not like to lose this opportunity.\n\nI will be fully available from Monday of next week, at any time that suits you.\n\nThank you for your understanding.\n\nYours sincerely,\nAna Beltrán"
+  },
+  {
+   "id": 8,
+   "situacion": "You have been a member of a gym for two years but you are moving abroad next month. You want to cancel your membership. The gym manager, Mrs Wilson, has asked you to confirm your decision in writing. Write an email to Mrs Wilson.",
+   "registro": "formal",
+   "puntos": [
+    "state that you wish to cancel",
+    "give the reason and the final date",
+    "ask about any remaining payments"
+   ],
+   "modelo": "Dear Mrs Wilson,\n\nFurther to our conversation at reception, I am writing to confirm that I wish to cancel my gym membership, number 20877.\n\nThe reason is that my company is transferring me to another country at the end of next month. My last day of training will therefore be 28 June, and I would like the cancellation to take effect from that date.\n\nCould you please let me know whether there are any outstanding payments or cancellation fees? I would also appreciate written confirmation once the process is complete.\n\nThank you for your help.\n\nYours sincerely,\nJavier Molina"
+  },
+  {
+   "id": 9,
+   "situacion": "Your English-speaking neighbour, Emma, is going on holiday for two weeks and has asked in a note whether you can look after her cat and water her plants. Write an email to Emma.",
+   "registro": "informal",
+   "puntos": [
+    "agree to help",
+    "ask about the cat's routine",
+    "say how she can give you the keys"
+   ],
+   "modelo": "Hi Emma,\n\nOf course I can help! I would be delighted to look after Luna and your plants while you are away. Have a wonderful holiday.\n\nCould you tell me a bit about Luna's routine? For example, how much food she needs, whether she is allowed outside and if there is anything she should not eat. Also, does she need any medicine?\n\nAs for the keys, you could leave them with me on Friday evening. I will be at home after six, so just knock on my door.\n\nSend me a photo of your holiday!\n\nSee you soon,\nLucía"
+  },
+  {
+   "id": 10,
+   "situacion": "You attended a three-day professional conference last week. The organiser, Dr Hughes, has asked all participants for feedback about the event. Write an email to Dr Hughes.",
+   "registro": "semi-formal",
+   "puntos": [
+    "say what you enjoyed most",
+    "mention one problem",
+    "suggest an improvement for next year"
+   ],
+   "modelo": "Dear Dr Hughes,\n\nThank you for organising such an interesting conference. I particularly enjoyed the workshop on data protection, which was practical and very well presented, and the networking dinner gave me the chance to meet useful contacts.\n\nHowever, I found that the sessions on the second day started late, and the rooms were rather crowded and hot.\n\nFor next year, I would suggest using a larger venue and publishing a stricter timetable in advance. A mobile app with the schedule could also be helpful.\n\nI hope to attend again.\n\nBest regards,\nIsabel Cano"
+  },
+  {
+   "id": 11,
+   "situacion": "You have just found out that your cousin Jack has passed his driving test after failing twice. He sent you a short message to tell you the good news. Write an email to Jack.",
+   "registro": "informal",
+   "puntos": [
+    "congratulate him",
+    "say how you feel about it",
+    "suggest a way to celebrate together"
+   ],
+   "modelo": "Dear Jack,\n\nCongratulations!!! I was so happy when I read your message. After two attempts, you really deserve this, and it shows how determined you are.\n\nI am so proud of you. I remember how nervous you were before the last exam, so I can imagine what a relief it must be now.\n\nWe have to celebrate properly. Why don't you drive us to the coast this weekend? I will pay for lunch at that fish restaurant you like. Let me know if you are free on Saturday.\n\nLots of love,\nCarmen"
+  },
+  {
+   "id": 12,
+   "situacion": "You live in a block of flats. For the last week, a neighbour has been playing loud music late at night, and you cannot sleep. You do not know the neighbour well but have decided to write to him. Write an email to the neighbour.",
+   "registro": "semi-formal",
+   "puntos": [
+    "explain the problem politely",
+    "say how it affects you",
+    "suggest a solution"
+   ],
+   "modelo": "Dear Mr Turner,\n\nI am your neighbour from flat 4B, and I am writing about a small problem I would like to solve in a friendly way.\n\nDuring the past week, music has been coming from your flat until after midnight. Since I have to get up at six for work, I have been sleeping very badly and feel exhausted during the day.\n\nCould you possibly turn the volume down after ten o'clock, or use headphones? I am sure we can find an arrangement that suits us both.\n\nThank you for your understanding.\n\nKind regards,\nRosa Delgado"
+  },
+  {
+   "id": 13,
+   "situacion": "You work in a travel agency. A customer, Ms Brown, wrote to ask for information about a week-long trip to Italy next September, because she has never travelled there before. Write an email to Ms Brown.",
+   "registro": "formal",
+   "puntos": [
+    "thank her and suggest two destinations",
+    "give details about price and what is included",
+    "invite her to visit the agency"
+   ],
+   "modelo": "Dear Ms Brown,\n\nThank you for contacting Sunrise Travel about your holiday in Italy.\n\nFor a first visit, I would recommend either Rome, for its history and food, or Florence, which is smaller and ideal for art lovers. Both are lovely in September.\n\nOur seven-night package costs 890 euros per person. It includes return flights, accommodation in a three-star hotel with breakfast and airport transfers. Entrance fees are not included.\n\nIf you would like further details, you are welcome to visit our office any weekday between 9 and 5.\n\nYours sincerely,\nMartín Ortega\nSunrise Travel"
+  },
+  {
+   "id": 14,
+   "situacion": "You are studying for an exam and have missed two lessons because of a family emergency. Your teacher, Mr Green, has mentioned that there was an important test review. Write an email to Mr Green.",
+   "registro": "semi-formal",
+   "puntos": [
+    "explain why you were absent",
+    "ask for the missed materials",
+    "ask when you could do the test"
+   ],
+   "modelo": "Dear Mr Green,\n\nI am writing to explain why I missed the last two lessons. A close family member was taken to hospital, and I had to travel to be with my family.\n\nWould it be possible to get the notes and exercises we covered, especially those from the test review? I would like to catch up as soon as possible.\n\nI would also like to know when I could take the test, since I understand the rest of the class has already done it.\n\nThank you for your help.\n\nBest regards,\nNuria Salas"
+  },
+  {
+   "id": 15,
+   "situacion": "Your company is organising an end-of-year dinner. Your colleague Paul has emailed everyone asking for suggestions about the restaurant and any special food requirements. Write an email to Paul.",
+   "registro": "informal",
+   "puntos": [
+    "suggest a restaurant and say why",
+    "mention your food requirement",
+    "offer to help with the booking"
+   ],
+   "modelo": "Hi Paul,\n\nThanks for organising the dinner, it's going to be great!\n\nI'd suggest La Fonda, the Spanish place near the station. The food is delicious, the prices are reasonable and it has a private room that would be perfect for our group of thirty.\n\nOne thing: I'm vegetarian, so I'd need a main course without meat or fish. I think they have some good options, but it would be better to check.\n\nIf you like, I can phone the restaurant and make the booking. I'm free all afternoon tomorrow.\n\nCheers,\nIrene"
+  }
+ ],
+ "essay": [
+  {
+   "id": 1,
+   "enunciado": "Some people believe that children should start learning a foreign language at primary school. Others say that secondary school is a better time. Some people say that young children learn languages more easily. Others think that primary schools should concentrate on basic subjects.\n\nWrite an essay giving your opinion. You should write at least 250 words.",
+   "puntos": [
+    "Young children learn languages more easily.",
+    "Primary schools should concentrate on basic subjects like reading and maths."
+   ],
+   "modelo": "Learning a foreign language is one of the most valuable skills a person can acquire, and I firmly believe that children should begin at primary school rather than waiting until they are teenagers.\n\nThe main reason is that young children absorb languages with remarkable ease. Their brains are flexible, and they are not afraid of making mistakes, so they imitate sounds naturally and develop a good accent. Teenagers, in contrast, often feel self-conscious and find pronunciation much harder. A child who starts at six, for example, will usually be comfortable with basic conversation by the age of ten. Early exposure also gives them years of extra practice, which is simply impossible to replace later.\n\nAnother advantage is that early learning builds positive attitudes. If children discover a new language through songs, games and stories, they associate it with enjoyment instead of pressure. This enthusiasm tends to last, which makes later study at secondary school far more productive. Moreover, contact with other languages helps children understand their own language better, as they begin to notice how grammar works.\n\nOn the other hand, some people argue that primary schools should focus on reading, writing and mathematics, and that adding a language would overload the timetable. This concern is understandable. However, language lessons do not need to be long or heavy. Twenty minutes a day, combined with other subjects, is enough to make progress, and research suggests that bilingual children often perform better in other areas, such as problem solving. Teachers can also integrate vocabulary into art or music classes, so nothing important is sacrificed.\n\nIn conclusion, although basic subjects are undoubtedly important, I believe that introducing a foreign language in primary education brings clear benefits. It is easier, more enjoyable and more effective when children are young, so schools should not delay it."
+  },
+  {
+   "id": 2,
+   "enunciado": "Nowadays many people work from home instead of going to an office. Some people say that working from home makes employees more productive. Others believe that it harms teamwork and company culture.\n\nWrite an essay giving your opinion. You should write at least 250 words.",
+   "puntos": [
+    "Working from home makes employees more productive.",
+    "Working from home harms teamwork and company culture."
+   ],
+   "modelo": "Since the pandemic, working from home has become a normal option for millions of employees. Although it has real drawbacks, I believe that the benefits are greater, provided that companies organise it sensibly.\n\nFirst of all, remote work can increase productivity. Employees avoid long commutes and constant interruptions, so they can concentrate on demanding tasks for longer periods. A programmer who saves two hours of travelling every day, for instance, can use that time to rest or work, and usually performs better as a result. Fewer office distractions also mean that many people finish their tasks earlier and feel more satisfied with their performance.\n\nIn addition, working from home improves well-being and flexibility. People can organise their day around family responsibilities or personal needs, which reduces stress. Happier workers are normally more loyal, and this saves companies the cost of recruiting and training new staff. It also allows firms to hire talented people who live far away from the office. Some employees even say that they save a considerable amount of money on transport, lunches and clothes, which further improves their quality of life.\n\nCritics claim that remote work damages teamwork and weakens the sense of belonging to a company. It is true that casual conversations in the corridor often lead to good ideas, and new employees may feel isolated. Nevertheless, these problems can be solved. Regular video meetings, occasional days in the office and clear communication tools can maintain close relationships without forcing everybody to travel every day. Managers, for their part, must learn to trust their staff and evaluate results rather than hours spent at a desk.\n\nTo sum up, working from home offers greater productivity, flexibility and access to talent. While it needs careful management to protect collaboration, I am convinced that a hybrid system, combining home and office, is the best model for most workplaces."
+  },
+  {
+   "id": 3,
+   "enunciado": "Some people think that social media has made people more connected. Others say it has made us lonelier and more anxious. Some people say we can keep in touch with friends all over the world. Others say real conversations are disappearing.\n\nWrite an essay giving your opinion. You should write at least 250 words.",
+   "puntos": [
+    "Social media lets us keep in touch with friends all over the world.",
+    "Real face-to-face conversations are disappearing."
+   ],
+   "modelo": "Social media platforms are used by billions of people every day, and there is an ongoing debate about whether they bring us closer together or push us apart. In my opinion, they offer genuine benefits, but only if we use them in moderation.\n\nOn the positive side, social media makes communication easier than ever. Families separated by thousands of kilometres can share photos and talk on video calls at no cost. Migrants, for example, can stay in close contact with relatives in their home country, something that was difficult a generation ago. Online groups also allow people with unusual interests or health conditions to find communities that understand them. In addition, translation tools and video platforms mean that language barriers are less of an obstacle than before.\n\nFurthermore, these platforms can be a source of information and opportunity. Many people find jobs, learn new skills or organise local events through them. This helps those who live in small towns or who are shy in person to take part in society. A teacher can also share lessons and materials with hundreds of students at once, which would be impossible face to face.\n\nHowever, critics warn that online contact is shallow and can increase anxiety. Constantly comparing ourselves with perfect-looking lives may damage self-esteem, and time spent on screens often replaces conversations with people in the same room. These risks are real, particularly for teenagers. Even so, the problem lies in how we use the technology rather than in the technology itself. Setting time limits and meeting friends in person can prevent most of the damage. Parents can help by setting a good example and putting their own phones away during meals.\n\nIn conclusion, social media is a powerful tool that can strengthen relationships when used wisely. Rather than rejecting it, we should teach young people to balance their online and offline lives."
+  },
+  {
+   "id": 4,
+   "enunciado": "Many cities are trying to reduce traffic by banning cars from the centre. Some people say this is the best way to improve city life. Others think it will damage local businesses and make life harder for residents.\n\nWrite an essay giving your opinion. You should write at least 250 words.",
+   "puntos": [
+    "Banning cars improves air quality and makes streets safer.",
+    "It will damage local shops and make life harder for residents."
+   ],
+   "modelo": "As cities grow, traffic has become one of their most serious problems. In my view, restricting cars in the city centre is a sensible measure, although it must be accompanied by good alternatives.\n\nThe most obvious benefit is cleaner air. Exhaust fumes are a major cause of breathing problems, especially in children and the elderly. When cities such as Oslo and Madrid limited cars in their centres, pollution levels fell noticeably. Quieter streets also mean less noise and a more pleasant atmosphere for everybody. Cities that have done so also report fewer accidents, which means fewer injuries and lower costs for hospitals.\n\nA second advantage is safety and space. Without constant traffic, pedestrians and cyclists can move around more freely, and the space previously used for parking can become squares, trees or café terraces. This tends to attract visitors, so the centre becomes more lively rather than less. Residents often discover that daily errands become simpler and more sociable when they can walk to the market, instead of searching for a parking space.\n\nNevertheless, shop owners often fear that customers who arrive by car will go elsewhere, and some residents, such as disabled people, depend on their vehicles. These worries deserve attention. However, experience shows that people who walk or use public transport frequently spend as much money, because they visit more often. Exceptions can be made for those with reduced mobility, and delivery vehicles can be allowed at certain hours. In practice, a gradual introduction, starting with a few streets, allows people to adapt and gives the authorities time to correct mistakes.\n\nIn conclusion, limiting cars in city centres improves health, safety and quality of life. Provided that public transport is reliable and affordable, the benefits clearly outweigh the inconveniences, and more cities should follow this example."
+  },
+  {
+   "id": 5,
+   "enunciado": "Some people believe that university education should be free for everyone. Others think students should pay for it themselves. Some people say education is a right. Others say only those who benefit should pay.\n\nWrite an essay giving your opinion. You should write at least 250 words.",
+   "puntos": [
+    "Education is a right and should be free for everyone.",
+    "Students who benefit from a degree should pay for it."
+   ],
+   "modelo": "The cost of higher education is a controversial issue in many countries. Although I understand the arguments for charging fees, I believe that universities should be free, or at least very cheap, for those who want to study.\n\nTo begin with, free education promotes equality of opportunity. If a degree is expensive, talented young people from poor families may decide not to study at all, or leave university with enormous debts. This wastes potential and reinforces social differences. Countries like Germany, where public universities charge almost nothing, show that students from many backgrounds can reach higher education. Moreover, a degree without heavy debt allows young graduates to start businesses, buy homes and start families earlier.\n\nSecondly, society as a whole benefits from well-educated citizens. Graduates become doctors, engineers and teachers, and they usually earn higher salaries and pay more taxes. In other words, public investment in universities returns to the state in the long term. It is therefore fair that the whole community finances it. A country that wants innovation and scientific progress cannot afford to lose talented minds because of money.\n\nOpponents argue that it is unfair for taxpayers to pay for the future careers of individuals, and that students who pay value their studies more. There is some truth in this, but the problem can be handled differently. Free tuition could be combined with entry requirements and a minimum level of academic progress, so that places are not wasted. Taxes on high incomes could also help to cover the costs. Some countries also ask graduates to contribute later through the tax system, which is another fair option.\n\nIn conclusion, I believe that making university education free is a fair and productive investment. It gives everyone the chance to succeed and strengthens the economy, as long as the system remains demanding and well managed."
+  },
+  {
+   "id": 6,
+   "enunciado": "Governments are being encouraged to introduce a four-day working week. Some people say it would make employees healthier and happier. Others believe it would reduce productivity and harm the economy.\n\nWrite an essay giving your opinion. You should write at least 250 words.",
+   "puntos": [
+    "A shorter week would make workers healthier and happier.",
+    "It would reduce productivity and harm the economy."
+   ],
+   "modelo": "The idea of a four-day working week has moved from a dream to a serious proposal, with several companies and even countries running trials. I am convinced that it is a positive change, although it will not suit every sector.\n\nThe main advantage is that employees would enjoy a better balance between work and private life. An extra day off gives people time to rest, exercise and spend time with their families, which reduces stress and illness. A healthier workforce takes fewer sick days, and this saves money for employers. Employees would also have more energy to look after their homes and communities, which has positive effects well beyond the office.\n\nMoreover, trials suggest that productivity does not fall. When people know they have less time, they tend to organise their work better, avoiding unnecessary meetings and distractions. In a British pilot scheme, most companies reported that their revenue stayed the same, while staff were more motivated and less likely to resign. Shorter schedules force managers to concentrate on what really matters, and many employees say they feel more engaged during the hours they do work.\n\nOf course, critics point out that some jobs cannot simply be compressed. Hospitals, shops and factories must stay open, and a shorter week might force them to hire more workers or pay overtime. This is a valid concern. Nevertheless, these organisations could use rotating shifts, and the additional hiring would even create employment. The model can be adapted instead of being imposed in the same way everywhere. Smaller businesses, in particular, may need support from the government during the first years of the change.\n\nTo conclude, a four-day week offers clear gains in health, motivation and loyalty without necessarily damaging results. Governments should therefore encourage experiments and extend the system wherever it proves workable."
+  },
+  {
+   "id": 7,
+   "enunciado": "Some people think that the best way to protect the environment is for individuals to change their daily habits. Others say that only governments and large companies can solve the problem.\n\nWrite an essay giving your opinion. You should write at least 250 words.",
+   "puntos": [
+    "Individuals should recycle, save energy and use less plastic.",
+    "Only governments and big companies can really make a difference."
+   ],
+   "modelo": "Climate change is the greatest challenge of our time, and people often disagree about who should act. I believe that responsibility is shared, but governments and companies have a larger role than individuals.\n\nThere is no doubt that personal habits matter. Recycling, saving electricity and avoiding single-use plastic reduce waste, and when millions of people do these things, the effect is significant. Individual choices also send a message to businesses, because consumers who prefer sustainable products encourage firms to offer more of them. These campaigns, although modest, also raise awareness and help to create a culture in which wasting resources seems unacceptable.\n\nHowever, the scale of the problem requires decisions that individuals cannot make alone. A few companies produce a large share of global emissions, and only governments can set laws on pollution, invest in renewable energy or improve public transport. A person cannot take a train that does not exist, however much they would like to. For example, countries that have taxed carbon emissions or subsidised solar panels have cut their pollution far faster than any recycling campaign could achieve. Without clear rules, companies that invest in cleaner methods are often punished by competitors who continue to pollute and keep their prices low.\n\nSome people argue that waiting for politicians is an excuse and that personal action is the only thing we control. I partly agree, since moral pressure can change behaviour. Yet if we rely only on individual goodwill, progress will be too slow and unequal, because not everybody can afford to buy ecological products. Furthermore, many families lack the time or money to make ethical choices every day.\n\nIn conclusion, small daily actions are useful and should be encouraged, but real change depends on strong regulation and corporate responsibility. Citizens should therefore both change their habits and demand more from their leaders."
+  },
+  {
+   "id": 8,
+   "enunciado": "Some people say that children spend too much time using screens such as phones, tablets and computers. Others believe that technology is an essential part of modern education and play.\n\nWrite an essay giving your opinion. You should write at least 250 words.",
+   "puntos": [
+    "Children spend too much time on screens and this harms their health.",
+    "Technology is an essential part of modern education."
+   ],
+   "modelo": "Today, even very young children use phones and tablets daily. While technology offers many opportunities, I believe that parents and schools must limit screen time to protect children's health and development.\n\nThe first concern is physical and mental well-being. Children who spend hours in front of a screen move less, sleep worse and may suffer from poor eyesight or back pain. Doctors have also linked excessive use of games and social networks with anxiety and difficulty concentrating. A child who goes to bed with a tablet, for example, often wakes up tired and finds it harder to pay attention in class. Teachers also report that pupils who spend long hours online find it harder to read long texts or listen carefully.\n\nAnother problem is that screens reduce real-life experiences. Playing outside, reading books and chatting with friends develop creativity, social skills and patience. These abilities are not easily learned from an app. Boredom, too, is useful, because it pushes children to invent games and to use their imagination.\n\nOn the other hand, supporters of technology rightly point out that children need digital skills for the future and that educational programmes can make learning more interesting. I agree that complete prohibition is unrealistic and even unhelpful. Nevertheless, using a computer to research a project is very different from watching videos for hours. The key is quality and quantity: clear time limits, content suitable for their age and adult supervision. Many schools already use tablets successfully, but always as part of a carefully planned lesson. Parents, however, should remain responsible for controlling what their children watch at home.\n\nIn summary, technology is a useful tool, but too much of it can harm young people. Families and teachers should work together to establish healthy rules, so that children benefit from the digital world without losing the pleasures of the physical one."
+  },
+  {
+   "id": 9,
+   "enunciado": "Some people believe that governments should spend more money on public transport rather than on building new roads. Others think that roads are more important for the economy.\n\nWrite an essay giving your opinion. You should write at least 250 words.",
+   "puntos": [
+    "Public transport is cheaper and cleaner for everyone.",
+    "New roads are essential for business and the economy."
+   ],
+   "modelo": "Transport systems shape the way we live and work, so decisions about where to invest are very important. In my opinion, governments should give priority to public transport over new roads.\n\nThe first reason is efficiency. A single train or bus can carry the same number of passengers as dozens of cars, using far less space and energy. Building more roads usually does not solve congestion, because new roads attract more drivers and the traffic soon returns. Many cities have learned this lesson the hard way. Trains and trams are also more predictable, since they do not get stuck in traffic jams. Fewer cars also means fewer accidents, which reduces the burden on emergency services.\n\nThe second reason is the environment and health. Public transport produces fewer emissions per person, and when people walk to a station they also get some exercise. Moreover, it provides mobility for those who cannot drive or afford a car, such as students, older people and low-income workers. This makes society fairer and more connected. Cities with good networks, such as Zurich, show that people willingly leave their cars at home when the service is frequent and punctual.\n\nThose who favour roads argue that businesses depend on lorries and that rural areas have no alternative to cars. This is partly true, and some road maintenance will always be necessary. However, goods can be moved by rail over long distances, and improved bus services can also reach small towns. The goal is not to abandon roads entirely but to invest wisely. Electric buses and shared vehicles can fill the gaps in less populated areas.\n\nIn conclusion, spending on public transport brings greater benefits for the economy, the environment and social equality than building more motorways. Governments that think about the future should make buses, trams and trains their main priority."
+  },
+  {
+   "id": 10,
+   "enunciado": "Some people say that fast food should be taxed or banned near schools to fight obesity. Others think that people should be free to choose what they eat.\n\nWrite an essay giving your opinion. You should write at least 250 words.",
+   "puntos": [
+    "Fast food should be taxed or restricted to fight obesity.",
+    "People should be free to choose what they eat."
+   ],
+   "modelo": "Obesity has become a major health problem in many countries, and fast food is often blamed. I believe that governments should introduce certain restrictions, particularly around schools, although a complete ban would be excessive.\n\nTo begin with, fast food is cheap, convenient and heavily advertised, which makes it very difficult for children to resist. These products are usually high in sugar, salt and fat, and eating them regularly increases the risk of diabetes and heart disease. Since treating these illnesses costs public health systems billions, it is reasonable for the state to intervene. Fast food also tends to be sold in large portions, so people often eat far more than they realise.\n\nA tax on unhealthy food could be an effective tool. When Mexico introduced a tax on sugary drinks, consumption fell and the money collected was used for health programmes. Similarly, limiting the number of fast-food outlets near schools would reduce temptation during the day, when pupils often have little supervision. Revenue from such taxes could even subsidise fruit and vegetables, making the healthy option more attractive to poorer families.\n\nHowever, opponents argue that adults should be free to decide what to eat and that such measures treat citizens like children. This is a fair point, and I do not think that governments should control everyone's diet. Even so, freedom of choice is only real when people have information and healthy alternatives. Taxes and school rules do not forbid anything; they simply make healthier choices easier. Schools, meanwhile, can teach children to cook simple meals, so they leave education with real knowledge about food.\n\nIn conclusion, moderate regulation of fast food, together with education about nutrition, is a balanced response to obesity. It protects young people without taking away the right of adults to enjoy a burger occasionally."
+  },
+  {
+   "id": 11,
+   "enunciado": "Some people say that tourism brings great benefits to local communities. Others believe that mass tourism damages the places people visit. Some argue that it creates jobs, while others say it ruins local culture and the environment.\n\nWrite an essay giving your opinion. You should write at least 250 words.",
+   "puntos": [
+    "Tourism creates jobs and brings money to local communities.",
+    "Mass tourism damages local culture and the environment."
+   ],
+   "modelo": "Tourism is one of the world's biggest industries, and many popular destinations now struggle with huge numbers of visitors. I believe that tourism is beneficial overall, but it urgently needs better control.\n\nThe economic advantages are undeniable. Hotels, restaurants, guides and shops all depend on visitors, and in some regions tourism is the main source of employment. A small coastal village, for instance, can survive thanks to the income generated in summer, which also pays for roads, hospitals and schools. Tourism can also help to preserve traditions, because crafts and festivals become valuable when people want to see them. Local guides, artists and farmers often find a new market for their products, which keeps young people from leaving for the cities.\n\nNevertheless, the negative effects cannot be ignored. Crowds damage beaches, monuments and natural parks, and rising prices push local residents out of their own neighbourhoods. In cities like Venice and Barcelona, many inhabitants feel that their home has become a theme park. Additionally, planes and cruise ships produce large amounts of pollution. Waste is another issue, since small communities rarely have the infrastructure to deal with thousands of extra visitors in a few weeks.\n\nSome people conclude that tourism should be drastically reduced. I do not agree, because too many families would lose their livelihood. A better solution is to manage it: limiting the daily number of visitors to fragile sites, charging entrance fees that fund conservation, and encouraging travellers to visit less famous places during quieter months. Tourists themselves can contribute by staying in locally owned guesthouses and respecting the rules of the places they visit.\n\nIn conclusion, tourism creates wealth and opportunities, but only responsible policies can prevent it from destroying what visitors come to admire. With sensible limits, destinations and tourists can both benefit."
+  },
+  {
+   "id": 12,
+   "enunciado": "Some people believe that robots and artificial intelligence will take away many jobs. Others say that new technology will create more jobs than it destroys.\n\nWrite an essay giving your opinion. You should write at least 250 words.",
+   "puntos": [
+    "Robots and AI will replace many workers.",
+    "New technology will create more jobs than it destroys."
+   ],
+   "modelo": "Artificial intelligence and automation are changing the workplace faster than ever, and many people fear for their jobs. Although some positions will inevitably disappear, I am optimistic that technology will create new opportunities, provided that society prepares itself.\n\nIt is true that machines are already replacing humans in repetitive tasks. Factory assembly, cashier work and basic data entry are being automated, and this affects workers who have few qualifications. Pretending that nobody will lose their job would be unrealistic and unfair. In hospitals, for instance, algorithms already help doctors to detect illnesses earlier than before. This is a serious social problem that politicians cannot ignore.\n\nHowever, history shows that technological revolutions generate new kinds of employment. When computers appeared, typists became less necessary, but millions of jobs arose in software, design and online services. Today, similar roles are emerging in areas such as data analysis, cybersecurity and the maintenance of robots. Moreover, machines can take over dangerous or boring tasks, leaving people free to do work that needs creativity, empathy and judgement. Entirely new professions, which nobody imagined twenty years ago, such as app developers or social media managers, are now commonplace.\n\nThe real challenge is the transition. Workers whose jobs vanish need training to move into new fields, and this will not happen automatically. For example, a driver replaced by a self-driving vehicle may need months of education to find another position. Governments and companies should therefore invest heavily in retraining programmes and support those who are unemployed in the meantime. Companies that benefit from automation also have a moral duty to help finance this support.\n\nIn conclusion, artificial intelligence will transform the labour market, but it need not lead to mass unemployment. If we guide the change with education and fair policies, technology can improve working life instead of threatening it."
+  },
+  {
+   "id": 13,
+   "enunciado": "Some people think that people should buy fewer things and live more simply. Others believe that buying new products helps the economy and improves our lives.\n\nWrite an essay giving your opinion. You should write at least 250 words.",
+   "puntos": [
+    "We buy too many things we do not need.",
+    "Consumer spending helps the economy and creates jobs."
+   ],
+   "modelo": "We live in a consumer society where advertising constantly encourages us to buy more. In my opinion, people would be happier and the planet healthier if we all consumed less, although spending still plays a useful role in the economy.\n\nThe first problem with excessive consumption is its impact on the environment. Producing and transporting goods uses enormous amounts of energy and raw materials, and many items are thrown away after a short time. Fast fashion, for example, encourages people to buy clothes they wear only a few times, creating mountains of waste. Clothes, gadgets and furniture are often replaced long before they stop working, simply because fashion changes. Companies, too, are increasingly proud of products that last.\n\nIn addition, buying more does not necessarily make people happier. Studies suggest that once basic needs are covered, extra possessions bring only short-lived pleasure. Many individuals find that experiences, such as travelling or spending time with friends, give them lasting satisfaction. Living more simply can also reduce financial stress, since there is less pressure to earn money to pay for things we hardly use. People who own fewer things also tend to spend less time cleaning, organising and worrying about them.\n\nThe opposing view is that consumer spending supports businesses and employment, and that a sudden fall in demand could cause unemployment. This is a legitimate worry. Nevertheless, consuming less does not mean consuming nothing. We can spend on higher-quality products that last longer, repair what we own and support local producers, which still sustains the economy while reducing waste. Governments could help by encouraging repair shops and second-hand markets, which create local jobs.\n\nTo conclude, a more thoughtful approach to shopping benefits both individuals and the environment. Buying fewer but better things is a realistic way to combine economic activity with sustainable living."
+  },
+  {
+   "id": 14,
+   "enunciado": "Some people say that regular exercise should be a compulsory part of every school day. Others think that school time should be used only for academic subjects.\n\nWrite an essay giving your opinion. You should write at least 250 words.",
+   "puntos": [
+    "Exercise keeps children healthy and helps them concentrate.",
+    "School time should be used only for academic subjects."
+   ],
+   "modelo": "Many children today spend most of their day sitting, at school and at home. I strongly believe that daily physical activity should be a compulsory part of the school timetable, because it benefits both body and mind.\n\nThe most obvious advantage is health. Regular exercise strengthens the heart, helps to control weight and reduces the risk of illnesses later in life. Since many families lack time or money to take children to sports clubs, school is the one place where every child can be active. This is especially important for those who would otherwise do little exercise. In addition, active children are less likely to become anxious, as physical effort helps people to release tension.\n\nA second benefit is academic. Research shows that pupils who exercise concentrate better, remember more and are calmer in class. A short session of running or team games before a difficult lesson can wake children up and improve their results. Sport also teaches valuable social skills such as cooperation, discipline and accepting defeat. Teachers often notice that a lively break or a sports lesson makes the following class calmer and more productive.\n\nSome parents and teachers argue that every hour spent on sport is an hour taken from subjects such as maths or languages, especially when exams are approaching. I understand this concern, but the evidence suggests that active children do not fall behind; on the contrary, they often perform better. Besides, activities can be varied so that students who dislike competitive sports can choose dance, yoga or walking instead. Schools with limited facilities can organise walking groups or games in the playground, which cost almost nothing.\n\nIn conclusion, making exercise compulsory in schools is a simple and effective way to improve children's health, behaviour and learning. Education should develop the whole person, not just the mind."
+  },
+  {
+   "id": 15,
+   "enunciado": "Some people believe that older people should continue to live independently in their own homes. Others think that it is better for them to live with their families or in care homes.\n\nWrite an essay giving your opinion. You should write at least 250 words.",
+   "puntos": [
+    "Older people are happier and healthier in their own homes.",
+    "They are safer with their families or in care homes."
+   ],
+   "modelo": "As populations age, many families face the difficult question of where their elderly relatives should live. In my opinion, older people should remain in their own homes for as long as it is safe, with proper support when necessary.\n\nThe main argument is independence. A home full of memories and familiar routines gives older people a sense of identity and control over their lives. Moving to an unfamiliar place can cause stress and loneliness, and some studies show that it may even speed up physical and mental decline. An elderly woman who knows her neighbours and shops in the same market every week, for example, remains socially active. Staying in a familiar neighbourhood also keeps older people in contact with doctors and friends they trust.\n\nFurthermore, modern services make independent living far more feasible than in the past. Home visits by nurses, meal delivery, alarm devices and adapted bathrooms allow people to stay safely in their houses. This is also cheaper for the state than a place in a care home. Technology such as video calls helps relatives to check on them every day, even from far away.\n\nAdmittedly, living alone carries risks. An older person may fall, forget to take medicine or feel isolated, and relatives often worry. In these cases, living with family or in a residential centre can be the right option, especially when someone suffers from a serious illness. However, this should be a decision based on each person's needs and wishes, not an automatic rule. Some families simply cannot offer the constant attention that an older relative requires.\n\nIn conclusion, staying at home preserves dignity and happiness for most elderly people, as long as help is available. Society should therefore invest in home care and keep residential options for those who genuinely need them."
+  }
+ ]
+}
